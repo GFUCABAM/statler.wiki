@@ -22,3 +22,4 @@ Most basic version possible:
 * [Problem Description](http://nevonprojects.com/sentiment-based-movie-rating-system/)
 * [Git GUI](https://desktop.github.com/)
 * [Object-relational mapping](https://en.wikipedia.org/wiki/Object-relational_mapping), a technique we will probably use
+* [meeting notes!](https://github.com/GFUCABAM/statler/wiki/Meeting-Notes-2015-10-09)
