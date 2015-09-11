@@ -23,3 +23,8 @@ Most basic version possible:
 * [Git GUI](https://desktop.github.com/)
 * [Object-relational mapping](https://en.wikipedia.org/wiki/Object-relational_mapping), a technique we will probably use
 * [meeting notes!](https://github.com/GFUCABAM/statler/wiki/Meeting-Notes-2015-10-09)
+
+# Areas to Explore
+* Fox Film Festival
+* Plays by the University Players
+* Music Department Performances
