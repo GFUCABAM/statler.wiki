@@ -1,0 +1,20 @@
+#Invasion of Poland
+It's imminent
+
+#Preliminary Design Ideas
+Most basic version possible:
+* Mining already existing movie reviews, correlating the appearing words and the star ratings
+* Has that been done already?
+* Clarify if we can use existing code (Open source). Contributing back could be good
+* Is this the right project for us? https://github.com/vivekn/sentiment
+
+*The central piece is a function that accepts text and spits out a rating.
+*There's stuff for the web side
+*We'll need to get/compile data
+
+# Technologies
+* We will be writing a web app.
+* PHP Moses has used, Ben is learning
+* Java all know Java, Ben and Moses have done some web development
+* .NET Ben has used
+
