@@ -18,3 +18,8 @@ Most basic version possible:
 * Java all know Java, Ben and Moses have done some web development
 * .NET Ben has used
 
+# Useful Links
+* [Problem Description](http://nevonprojects.com/sentiment-based-movie-rating-system/)
+* [Git GUI](https://desktop.github.com/)
+* [Object-relational mapping](https://en.wikipedia.org/wiki/Object-relational_mapping), a technique we will probably use
+* 
