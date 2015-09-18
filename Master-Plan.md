@@ -33,6 +33,8 @@
 <b>Other Schedule Milestones:</b>
 * Develop a list of project requirements
 * Make a proposal to the "Ten! Ten! Ten!" theater people
+* Get everyone set up with the technologies needed to do development
 * Come up with specs for automatic deployment so it can be outsourced
 * UI Conceptual Design - Charles
 * Design using UML
+* Research web development
