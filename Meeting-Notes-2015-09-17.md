@@ -28,6 +28,6 @@ Week 12 - 12/10 - Final Launch
 
 Schedule Milestones:
 * Come up with specs for automatic deployment and outsource
-* UI Design
+* UI Conceptual Design
 
 By Monday: Bring computer to meeting at 6:20 in EHS 119
