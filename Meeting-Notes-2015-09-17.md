@@ -1,5 +1,5 @@
 <b>Week 0 - 9/17</b>
-* This Schedule
+* This Schedule was made
 
 <b>Week 1 - Mon 9/21</b>
 * Bring your computer to meeting at 6:20 in EHS 119, we will be doing work on project both before and after class.
@@ -30,7 +30,7 @@
 
 <b>Week 12 - Thurs 12/10</b> - Final Launch
 
-<b>Schedule Milestones:</b>
+<b>Other Schedule Milestones:</b>
 * Come up with specs for automatic deployment so it can be outsourced
 * UI Conceptual Design - Charles
 * Design using UML
