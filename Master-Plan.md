@@ -38,4 +38,4 @@
 * Come up with specs for automatic deployment so it can be outsourced
 * UI Conceptual Design - Charles
 * Design using UML
-* Research web development
+* Learn about web development
