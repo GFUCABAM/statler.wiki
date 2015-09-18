@@ -30,4 +30,4 @@ Schedule Milestones:
 * Come up with specs for automatic deployment and outsource
 * UI Conceptual Design
 
-By Monday: Bring computer to meeting at 6:20 in EHS 119
+By Monday: Bring computer to meeting at 6:20 in EHS 119, we will be doing work on project before and after class.
