@@ -1,6 +1,6 @@
 <b>Week 0 - 9/17</b>
 * This Schedule was made
-* A (project description)[https://docs.google.com/document/d/1dsKGUtQsa1iruvDD49InSXNkCNRG1y-c1pDrh_MSYDM/edit] was started
+* A [project description](https://docs.google.com/document/d/1dsKGUtQsa1iruvDD49InSXNkCNRG1y-c1pDrh_MSYDM/edit) was started
 
 <b>Week 1 - Mon 9/21</b>
 * Bring your computer to meeting at 6:20 in EHS 119, we will be doing work on project both before and after class.
