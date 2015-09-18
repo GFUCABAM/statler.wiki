@@ -31,6 +31,7 @@
 <b>Week 12 - Thurs 12/10</b> - Final Launch
 
 <b>Other Schedule Milestones:</b>
+* Make proposal to the "Ten! Ten! Ten!" theater people
 * Come up with specs for automatic deployment so it can be outsourced
 * UI Conceptual Design - Charles
 * Design using UML
