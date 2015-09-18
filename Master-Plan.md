@@ -1,4 +1,4 @@
-<b>Week 0 - 9/17</b>
+<b>Week 0 - Thurs 9/17</b>
 * This Schedule was made
 * A [project description](https://docs.google.com/document/d/1dsKGUtQsa1iruvDD49InSXNkCNRG1y-c1pDrh_MSYDM/edit) was started
 
