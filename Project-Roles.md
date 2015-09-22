@@ -15,5 +15,5 @@ The Statler project will include several distinct high-level feature areas. I be
 | Language processing            |                    |
 | DevOps / deployment            |                    |
 | Outsourcing management         |                    |
+| Insourcing management          |                    |
 | Customer (Ten!^3) communication|                    |
-
