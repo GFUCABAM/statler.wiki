@@ -11,6 +11,8 @@
 
 <b>Week 2 - Thurs 10/1</b>
 
+<b>Week 3 - Mon 10/5</b> - Specifications due
+
 <b>Week 3 - Thurs 10/8</b>
 
 <b>Week 4 - Thurs 10/15</b> - Launch 0.1: a running shell involving all components (including database)
