@@ -2,6 +2,18 @@ The Statler project will include several distinct high-level feature areas. I be
 
 **TODO:** Go over this list and assign ownership on 9/24
 
-| Feature            | Owner              | Status             |
-|--------------------|--------------------|--------------------|
-|                    |                    |                    |
+| Feature                        | Owner              |
+|--------------------------------|--------------------|
+| UX + UI                        |                    |
+| HTML + Javascript              |                    |
+| API design                     |                    |
+| Server structure               |                    |
+| HTML server components         |                    |
+| API server components          |                    |
+| Database                       |                    |
+| Quality / system testing       |                    |
+| Language processing            |                    |
+| DevOps / deployment            |                    |
+| Outsourcing management         |                    |
+| Customer (Ten!^3) communication|                    |
+
