@@ -10,7 +10,7 @@ The Statler project will include several distinct high-level feature areas. I be
 | API server components          | Charles            |
 | Database                       | Anthony/Ben        |
 | Quality / system testing       | Moses              |
-| Language processing            | Anastasia          |
+| Language processing            | Anastasia/Charles  |
 | DevOps / Outsourcing           | Anastasia          |
 | Insourcing management          | Anthony            |
 | Customer (Ten!^3) communication| Ben                |
