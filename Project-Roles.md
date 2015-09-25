@@ -4,13 +4,13 @@ The Statler project will include several distinct high-level feature areas. I be
 
 | Feature                        | Owner              |
 |--------------------------------|--------------------|
-| HTML + Javascript              | Anthony?           |
-| API design                     |                    |
-| Server structure               |                    |
-| API server components          |                    |
-| Database                       |                    |
-| Quality / system testing       | Moses?             |
-| Language processing            | Anastasia / Charles|
-| DevOps / Outsourcing           |                    |
-| Insourcing management          |                    |
-| Customer (Ten!^3) communication|                    |
+| HTML + Javascript              | Anthony            |
+| API design                     | ???                |
+| Server structure               | Ben                |
+| API server components          | Charles            |
+| Database                       | Anthony/Ben        |
+| Quality / system testing       | Moses              |
+| Language processing            | Anastasia          |
+| DevOps / Outsourcing           | Anastasia          |
+| Insourcing management          | Anthony            |
+| Customer (Ten!^3) communication| Ben                |
