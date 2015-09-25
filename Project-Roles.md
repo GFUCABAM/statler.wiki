@@ -5,7 +5,7 @@ The Statler project will include several distinct high-level feature areas. I be
 | Feature                        | Owner              |
 |--------------------------------|--------------------|
 | HTML + Javascript              | Anthony            |
-| API design                     | ???                |
+| API design                     | Moses              |
 | Server structure               | Ben                |
 | API server components          | Charles            |
 | Database                       | Anthony/Ben        |
