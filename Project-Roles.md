@@ -4,16 +4,13 @@ The Statler project will include several distinct high-level feature areas. I be
 
 | Feature                        | Owner              |
 |--------------------------------|--------------------|
-| UX + UI                        |                    |
 | HTML + Javascript              | Anthony?           |
 | API design                     |                    |
 | Server structure               |                    |
-| HTML server components         |                    |
 | API server components          |                    |
 | Database                       |                    |
 | Quality / system testing       | Moses?             |
-| Language processing            |                    |
-| DevOps / deployment            |                    |
-| Outsourcing management         |                    |
+| Language processing            | Anastasia / Charles|
+| DevOps / Outsourcing           |                    |
 | Insourcing management          |                    |
 | Customer (Ten!^3) communication|                    |
