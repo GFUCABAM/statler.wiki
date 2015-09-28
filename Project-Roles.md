@@ -4,13 +4,13 @@ The Statler project will include several distinct high-level feature areas. I be
 
 | Feature                        | Owner              |
 |--------------------------------|--------------------|
-| HTML + Javascript              | Anthony            |
-| API design                     | Moses              |
-| Server structure               | Ben                |
-| API server components          | Charles            |
-| Database                       | Anthony/Ben        |
-| Quality / system testing       | Moses              |
-| Language processing            | Anastasia/Charles  |
-| DevOps / Outsourcing           | Anastasia          |
-| Insourcing management          | Anthony            |
-| Customer (Ten!^3) communication| Ben                |
+| [HTML + JavaScript](/GFUCABAM/statler/labels/HTML%20%2B%20Javascript) | Anthony |
+| [API design](/GFUCABAM/statler/labels/API%20design) | Moses |
+| [Server structure](/GFUCABAM/statler/labels/Server%20structure) | Ben |
+| [API server components](/GFUCABAM/statler/labels/API%20server%20components) | Charles |
+| [Database](/GFUCABAM/statler/labels/Database) | Anthony/Ben |
+| [Quality / system testing](/GFUCABAM/statler/labels/Quality%20%2F%20system%20testing) | Moses |
+| [Language processing](/GFUCABAM/statler/labels/Language%20processing) | Anastasia |
+| [DevOps / Outsourcing](/GFUCABAM/statler/labels/DevOps%20%2F%20Outsourcing) | Anastasia |
+| [Insourcing management](/GFUCABAM/statler/labels/Insourcing%20management) | Anthony |
+| [Customer (Ten!^3) communication](/GFUCABAM/statler/labels/Customer%20%28Ten%21%5E3%29%20communication) | Ben  |
