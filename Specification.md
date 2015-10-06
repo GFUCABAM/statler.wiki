@@ -1,10 +1,7 @@
 1. **Introduction** <p>
 Project Statler is an online system that allows playgoers to review plays from Ten! Ten! Ten!, a production by the George Fox University theater department. The webpage uses sentiment analysis to automatically rank plays according to the sentiments users express in their reviews. Plays are displayed in an ordered list, with the most positively reviewed plays placed at the top of the list.
-
   1. Goals and objectives
-
     1. Highest-level philosophical goals
-
       * To add an engaging, interactive element to Ten! Ten! Ten! playgoers’ experience
       * To provide Ten! Ten! Ten! directors and staff with valuable community feedback
       * To create a beautiful, well-written, modern, standards-compliant web application which team members can take pride in.
@@ -13,3 +10,244 @@ Project Statler is an online system that allows playgoers to review plays from T
   2. there
 
 2. hi
+
+
+High-level software goals
+Create an online system that allows users to review plays from Ten! Ten! Ten!
+Collect, analyze and store playgoers’ reviews
+Use sentiment analysis to rank plays
+Present system intuitively, informatively, and enjoyably
+
+Software context
+Each year, George Fox University hosts Ten! Ten! Ten!, a showcase of the theater department’s top directors. Many students and community members attend and enjoy the event. Many entertainment contexts include a forum for public feedback and ranking: Rotten Tomatoes is a prime example. Statler provides a similar experience to the attendees of Ten! Ten! Ten!.
+
+Major constraints
+20% of the project must be outsourced to another team. This will add a level of complexity to our design by having to let someone else build part of our project.
+ 
+
+Usage scenario
+
+User profiles
+Two primary user groups can make use of the software:
+Playgoers who wish to review a play they have seen, view play rankings, or view play reviews.
+Play directors, actors, and associates. who wish to see rankings and reviews of their plays, in order to receive feedback on what aspects viewers enjoyed the most, and what aspects could be improved.
+
+Use-cases
+Viewing play rankings
+Viewing play reviews
+Posting a play review
+Seeing which plays are being shown, and viewing play descriptions and general play information
+
+Special usage considerations
+The system must be sensitive to potential negative impacts on its users - particularly those involved in play production. The two most obvious dangers are overly negative reviews, and choosing worst plays.
+Overly negative reviews
+Problem:
+Any system which solicits honest reviews from the community at large is at risk of collecting overly negative or hostile reviews. This danger is magnified by the anonymous nature of the reviews. The system must avoid directing hatred towards the event’s contributors.
+Proposed Mitigation
+Technology similar to that with which we gage positive/negative sentiment could be applied to the level of undue hostility. At the most basic levels, reviews could be scanned for profanity. If deemed necessary (see note below), we can investigate more sophisticated hate detection engines. An extreme option would be to manually approve reviews prior to display.
+Choosing Worst Plays
+Problem
+If Statler gains sufficient user traction, being judged the best play could be quite a positive achievement. Unfortunately, being judged the worst play could be similarly negative. We don’t wish to expose participants to degrees of criticism outside the theater department’s comfort zone.
+
+Proposed Mitigation
+We could avoid having a worst play by fuzzing the bottom results - probably the bottom 50%. Thus, if we assume there are ten plays, the first five will appear with an ordered ranking, but the bottom five will all be unranked, and will be displayed at random.
+
+Note: We are currently communicating with the theater department to determine the proper degree of caution in these areas.
+
+Functional Model and Description
+Statler consists of several client and server components, as well as communication infrastructure between them.
+The website is based on a Representational State Transfer (REST) architecture. When a user visits the webpage, the web server sends the user the HTML and JavaScript code that make up the client-side application. Next,  this client-side application queries an API server for the data it needs to display. Depending on which web page is being displayed, the data requested may either be an ordered list of all plays, or the information and reviews about a specific play.
+
+
+This model has three levels: the client, the API server, and the database. (The app server is out of the picture once the page has been served.) Each of the layers can be broken down into a number of communicating pieces:
+
+When a review is posted, it is sent from the client-side application to the API server. The API server uses a sentiment evaluation function, which assigns a number to the review representing its positivity or negativity. The numbers associated with each review of a given play are averaged to determine the rank of that play.
+A discussion of each of the functions on the API server level follows.
+
+Function for getting list of plays
+Function summary
+Query the database for a list of plays and return json data to the client to be displayed
+
+Processing narrative (PSPEC) for function
+A request for a list of plays will come into this function and be translated into a query for the database. The database will send the information back to the function, which will parse it and send it back to the client as json.
+
+
+Function for getting play details
+Function summary
+Query the database for specific play details and return json data to the client to be displayed
+
+Processing narrative (PSPEC) for function
+A request for details of a specific play will come into this function and be translated into a query for the database. The database will send the information back to the function, which will parse it and send it back to the client as json. The information returned will include a list of play reviews.
+
+Function for posting a review
+Function summary
+The user can enter text into a submission box that will add their review to the play and update the play’s rating.
+
+Processing narrative (PSPEC) for function
+This function will handle API calls to post a review. (These calls originate when the user presses the “post” button.) It will receive json containing the review text from the client. It will send this review text to the “rate review” function, which will return a number representing the positivity of the sentiments in the review. A review object will be created in the database containing the text and the rating. This review object will be added to the list of reviews for the corresponding play. The play’s rating attribute (which is an average of the positivity numbers of all its reviews) needs to be updated to reflect the new review’s positivity number. A status code is then sent back to the client, indicating that the review was successfully posted. The client will then display the new review in the webpage’s list of reviews.
+
+Design Constraints
+There could be a race condition due to asynchronous requests from users posting reviews at the same time. This would manifest itself by causing the play’s rating to become corrupted. One possible solution is to implement the averaging function at the database level, to make it transactional.
+
+Function for rating a review
+Function summary
+This function will accept a review’s text and return a corresponding rating based on the language API.
+
+
+Processing narrative (PSPEC) for function
+Accepts the review from the “post review” function and assigns it a rating. Returns this rating back to the caller. The rating may be calculated with the aid of an open-source library. One such library is at https://github.com/vivekn/sentiment. 
+
+Data Model and Description
+
+Data Overview
+The system’s primary data objects consist of plays, lists of plays, and play reviews. The application’s data objects span the height of the system, stored in the database, transformed by the API, and interchanged with the client via JSON. The client renders the data into HTML and, in the case of reviews, generates data.
+
+In this section, each data entity is described in concept at the domain level, and in implementation at the JSON and SQL levels.
+
+Domain Data Description
+Entity Relationship Diagram:
+
+
+Play
+A play represents a specific Ten! Ten! Ten! performance. It includes the play’s name, description, participants, and related information. Relationally, each play is part of one or more play lists and has a collection of reviews, from which its average rating is calculated. The derived rating, though a concrete number at the implementation level, never appears to the user on any objective scale. Instead, it is used solely to rank plays relatively.
+
+Review
+Reviews are posted by website users, in reference to a specific play. A review’s text is user-generated and user-retrievable. A review also includes a time of submission, and a rating of the play. The review’s rating is not explicitly set or seen by the user. Instead, automated sentiment analysis generates the rating by analyzing the review’s text. The user sees the rating’s impact solely through its effect on the play’s relative ranking.
+
+Play List
+A play list represents an arbitrary, named, partially ordered collection of plays. The list’s indices are nullable, and a null index denotes the play belongs to an unordered collection at the end of the list. Lists exist in a few places throughout the system: The lists of plays run each night, and the ranked list are examples. Note that the plays run each night never change, but the indices of the ranked plays do.
+
+JSON Representation
+API Endpoints:
+/api/plays/<play_id> - supports: GET
+/api/plays/<play_id>/image.jpg - supports: GET
+/api/plays/<play_id>/reviews - supports: POST, GET
+/api/plays-lists/<list_id> - supports: GET
+
+Play
+Retrieving a play includes all related data, with the exception of its image. the image is served separately, and the target url is part of the play object body.
+
+GET /api/plays/<play_id>
+{
+    "id": "romeo-and-juliet",
+    "title": "Romeo & Juliet",
+    "director": "J. J. Abrams",
+    "actors": "Robert Downey Jr., Miss Piggy",
+    "showTimes": "April 1st (night 1)",
+    "description": "A Retro 60's sci-fi take on Shakespeare's classic.",
+    "imageUrl": "api/plays/romeo-and-juliet/image.jpg",
+    "rank": 3
+}
+Review
+Inbound
+When posted to the server, a review contains only the submitted text. The server will add the timestamp and rating before persisting it to the database.
+
+POST /api/plays/<play_id>/reviews
+{
+    "text": "This play was :-)"
+}
+Outbound
+When retrieved, the reviews will contain their timestamp (in ISO 8601 compliant format) for the sake of ordering on the client side. The explicit rating, however, will never be shown to the user. (Recall that plays will only be ranked relatively, not rated independently. Each play’s reviews will come back in a collection, and a POST (from above) will return a single record in the same format.
+
+GET /api/plays/<play_id>/reviews
+[
+    {
+        "text": "This play was :-)",
+        "date": "2015-09-27T22:54:00"
+    },
+    ...
+]
+Play List
+A play list is a json collection of entries, each of which includes a play and an index.  Note that the list index will be nullable (equivalently, omittable). Though the method of generating play lists may differ at the server level, those differences are below the JSON level, and each list will be displayed to the client in the same format.
+
+GET /api/plays-lists/<list_id>
+[
+{
+    "index": 1,
+    "play": {
+        "id": "romeo-and-juliet",
+        "title": "Romeo & Juliet",
+        "director": "J. J. Abrams",
+        "actors": "Robert Downey Jr., Miss Piggy",
+        "showTimes": "April 1st (night 1)",
+        "description": "A Retro 60's sci-fi take on Shakespeare's classic."
+        "imageUrl": "/plays/romeo-and-juliet/image.jpg"
+        "rank": 3
+    }    
+},
+...
+]
+Database Representation
+Database diagram
+
+Play
+The play table will be (from the web app’s perspective) static. Thus, the table can only hold non-changing information about the play, as reflected in the diagram above. The two titles refer to the verbose, human readable title (“Romeo & Juliet”) which will be displayed in the HTML and the lowercase, hyphen-separated url_title (“romeo-and-juliet”) which will be incorporated into page and API paths. Each play’s rank will not be included in this table. Instead, it will be extracted from the review table. This table will only be modified by system administrators.
+Review
+The review table will will store a record for each play review. Each review will be referentially tied to a specific play. Reveiw insertion will own most of the database-side processing, and the review table will own the play’s ratings:
+Reviews are inserted into the database via a stored procedure, which averages the ratings for all reviews of the specified play and includes that average rating in the review’s play_rating, additionally timestamping the review. To handle concurrent reviews, this procedure is locking and atomic. Each play’s current rating is then extracted by selecting the play_rating of the most recent review of that play.
+Play List
+Only some play lists are persistent: The list of plays run each day, or the unordered collection of all plays, for instance, are stored in the database. Others, like the list ordered by popularity, are instead generated at request-time. The lists contained in this table are solely modified by database administrators.
+
+
+Web Page Storyboard and UI Mockup
+The main page will have an ordered list of plays, ordered according to their rating which was determined automatically using text analysis.
+
+Clicking on a play directs the user to another page, which provides details for that play and shows its user reviews. There is also a box that allows the user to post their own review.
+
+If time allows, a landing page will also be implemented. The purpose of this page is to encourage users to post reviews. The page will display the plays in chronological order. When the user clicks a play, a popup will appear, allowing them to post a review. After the review is posted, they will be able to choose between rating another play, viewing the ranked list of plays, or viewing the play’s details page. 
+(This mockup uses placeholder images.) 
+
+Restrictions, Limitations, and Constraints
+    This project is taking on a real world application but by no means has any funding behind it. To fully develop and deploy this software will take a lot of innovation on our part as well as the utilization of free and open source programs to help achieve the end goal.
+    Along with the limitation of funds, 20% of the project must be outsourced to another team. Instead of building the project entirely ourselves, there will have to be communication between teams as part of our project is outsourced and as part of another team’s project is given to us.
+    This project has a major time constraint for the end of the semester and the debut of the Ten! Ten! Ten! production.
+ 
+Validation Criteria
+A documented website and database requirements for validation criteria will help provide a baseline for both validation and verification of functionality. The validation process cannot be completed without an established site requirements specification (see Requirement Section)
+
+Defect Prevention
+Website interface and database quality assurance needs to focus on preventing the introduction of defects into the site/database development process and not on trying to "test quality" after the site goes live. All testing is very limited in its ability to detect defects in code. The complexity of most website language options, and multiple standards, prevent testing of all possible environments with all possible combinations. All forms of development testing are a necessary activity at all levels. In all cases, testing is not sufficient to establish confidence that the website and database will be fit for its intended use. 
+In order to establish that confidence, as the developers, we are going to use a mixture of methods and techniques to prevent and detect errors. Our method of testing will include the development environment (an application normally used by the average user), the language itself, and risks common to database environments. We will not be able to verify the user-end of the environment, but the database and website will be tested to assure best possible output.
+
+Classes of tests
+Browser View Options: Classes of testing will include an online testing service. Without the ability to setup all possible environments that a user might present to our server, an online automated testing service will help. The online service automatically captures full page screenshot images of the website in various browsers within various OS platforms. This option presents a preview of the website design in browsers with or without Flash, Java and JavaScript to provide possible user views. One service is known as browser-screenshots Browsershots. It is a tremendously widespread option that provides screenshots of your website within minutes of a request. This will allow us to test from the user’s point of view on different browsers and systems. 
+
+Web Page Validator: A validator is a software program provided by w3schools to check a website against the web standards defined during the testing. Before starting the testing, the user can select the standard that were used for coding. When a validator is used to check HTML, XHTML or CSS documents, the service returns a list of errors found, according to the chosen standard. It also provides an option to show the error with corrections. It is a requirement to validate all web pages before publishing and deploying them. 
+http://www.w3schools.com/html/demo_html.asp
+
+Data load testing tool: HammerDB is an open source database load testing and benchmarking tool for Oracle, SQL Server, TimesTen, PostgreSQL, Greenplum, Postgres Plus Advanced Server, MySQL,  Redis and Trafodion SQL on Hadoop.
+http://www.hammerdb.com/
+
+Performance QA Testing: This site is trying to centralize efforts on performances QA testing: available hardware, available tools, and continuous benchmarking efforts of database systems. As the leader in PostgreSQL, it was created to allow members of the open source PostgreSQL community to have enterprise class hardware to test on before deployment. All testing within the open source community will include industry standard workloads: OLTP, DSS and BI. Other testing will be oriented to improve scalability and management of large data sets (loading, backups, restores, replication, etc).
+https://wiki.postgresql.org/wiki/Performance_QA_Testing
+
+Expected software response
+Each of the testing modules will provide us with error descriptions and user perspective to provide a clear understanding of project development progress. Each testing phase is performed at all stages of development to prevent any undesirable feature in the end product. 
+Land on an initial page
+Show plays and their current rankings
+Allow for reviews to be posted
+
+Performance requirements
+The server and database connections should be heavy enough to handle many requests at one time, as well as service them at a fast pace. Both of these will be handled with little delay to the user.
+Requests to the server will be handled in under 4 seconds (not including the time to send the data over the internet).
+Restrict data input to qualified data
+Secure, not allowing SQL injection
+ 
+
+Appendices
+Technologies
+Database
+Statler’s will make use of a relational SQL database, implemented with PostgreSQL.
+Server
+We will write our server components in Python, using the Django framework. Two Django apps will run alongside each other, one serving the site’s web pages, and the other serving the application’s RESTful API.
+Client
+The client will be an HTML5 web app. Pages will be served as self-filling templates, and will fetch data from the API upon landing on the client. Layout will be assisted by the Bootstrap framework, and API consumption will be handled through jQuery.
+Administration
+A unified, enterprise-grade product administration system is outside the scope of this project. SQL data generation and other administrative tasks will be completed ad-hoc, or supplemented with python scripts where appropriate.
+Product Strategies
+Statler’s success hinges upon generating a nontrivial user-base. To support this effort, we hope to market alongside Ten! Ten! Ten! in the following ways:
+Postcard-sized advertisements, posted alongside Ten! Ten! Ten! posters across campus.
+Handouts at the door, on the night of the show.
+A show program note
+A mention in the announcements prior to the show
+We are currently communicating with the theater department to secure their approval and assistance.
