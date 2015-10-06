@@ -23,7 +23,6 @@ Each year, George Fox University hosts Ten! Ten! Ten!, a showcase of the theater
 
   1. User profiles <p>
 Two primary user groups can make use of the software:
-
       * Playgoers who wish to review a play they have seen, view play rankings, or view play reviews.
       * Play directors, actors, and associates. who wish to see rankings and reviews of their plays, in order to receive feedback on what aspects viewers enjoyed the most, and what aspects could be improved.
 
