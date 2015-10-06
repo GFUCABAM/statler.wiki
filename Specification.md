@@ -1,4 +1,4 @@
-1.**Introduction** <p>
+1. **Introduction** <p>
 Project Statler is an online system that allows playgoers to review plays from Ten! Ten! Ten!, a production by the George Fox University theater department. The webpage uses sentiment analysis to automatically rank plays according to the sentiments users express in their reviews. Plays are displayed in an ordered list, with the most positively reviewed plays placed at the top of the list.
 
  1. Goals and objectives
@@ -19,7 +19,7 @@ Each year, George Fox University hosts Ten! Ten! Ten!, a showcase of the theater
  3. Major constraints <p>
 20% of the project must be outsourced to another team. This will add a level of complexity to our design by having to let someone else build part of our project.
  
-2.**Usage scenario**
+2. **Usage scenario**
 
  1. User profiles <p>
 Two primary user groups can make use of the software:
@@ -47,7 +47,7 @@ We could avoid having a worst play by fuzzing the bottom results - probably the 
 
     Note: We are currently communicating with the theater department to determine the proper degree of caution in these areas.
 
-3.**Functional Model and Description** <p>
+3. **Functional Model and Description** <p>
 Statler consists of several client and server components, as well as communication infrastructure between them. <p>
 The website is based on a Representational State Transfer (REST) architecture. When a user visits the webpage, the web server sends the user the HTML and JavaScript code that make up the client-side application. Next,  this client-side application queries an API server for the data it needs to display. Depending on which web page is being displayed, the data requested may either be an ordered list of all plays, or the information and reviews about a specific play. <p>
 This model has three levels: the client, the API server, and the database. (The app server is out of the picture once the page has been served.) Each of the layers can be broken down into a number of communicating pieces: <p>
@@ -80,32 +80,31 @@ This function will accept a review’s text and return a corresponding rating ba
      2. Processing narrative (PSPEC) for function
 Accepts the review from the “post review” function and assigns it a rating. Returns this rating back to the caller. The rating may be calculated with the aid of an open-source library. One such library is at https://github.com/vivekn/sentiment. 
 
-4.**Data Model and Description**
+4. **Data Model and Description**
 
-Data Overview
-The system’s primary data objects consist of plays, lists of plays, and play reviews. The application’s data objects span the height of the system, stored in the database, transformed by the API, and interchanged with the client via JSON. The client renders the data into HTML and, in the case of reviews, generates data.
-
+ 1. Data Overview <p>
+The system’s primary data objects consist of plays, lists of plays, and play reviews. The application’s data objects span the height of the system, stored in the database, transformed by the API, and interchanged with the client via JSON. The client renders the data into HTML and, in the case of reviews, generates data. <p>
 In this section, each data entity is described in concept at the domain level, and in implementation at the JSON and SQL levels.
 
-Domain Data Description
-Entity Relationship Diagram:
+ 2. Domain Data Description <p>
+     1. Entity Relationship Diagram:
 
 
-Play
+     2. Play <p>
 A play represents a specific Ten! Ten! Ten! performance. It includes the play’s name, description, participants, and related information. Relationally, each play is part of one or more play lists and has a collection of reviews, from which its average rating is calculated. The derived rating, though a concrete number at the implementation level, never appears to the user on any objective scale. Instead, it is used solely to rank plays relatively.
 
-Review
+     3. Review <p>
 Reviews are posted by website users, in reference to a specific play. A review’s text is user-generated and user-retrievable. A review also includes a time of submission, and a rating of the play. The review’s rating is not explicitly set or seen by the user. Instead, automated sentiment analysis generates the rating by analyzing the review’s text. The user sees the rating’s impact solely through its effect on the play’s relative ranking.
 
-Play List
+     4. Play List <p>
 A play list represents an arbitrary, named, partially ordered collection of plays. The list’s indices are nullable, and a null index denotes the play belongs to an unordered collection at the end of the list. Lists exist in a few places throughout the system: The lists of plays run each night, and the ranked list are examples. Note that the plays run each night never change, but the indices of the ranked plays do.
 
-JSON Representation
-API Endpoints:
-/api/plays/<play_id> - supports: GET
+ 2. JSON Representation <p>
+     1. API Endpoints: <p>
+<pre>/api/plays/<play_id> - supports: GET
 /api/plays/<play_id>/image.jpg - supports: GET
 /api/plays/<play_id>/reviews - supports: POST, GET
-/api/plays-lists/<list_id> - supports: GET
+/api/plays-lists/<list_id> - supports: GET</pre>
 
 Play
 Retrieving a play includes all related data, with the exception of its image. the image is served separately, and the target url is part of the play object body.
