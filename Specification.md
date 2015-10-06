@@ -99,17 +99,16 @@ Reviews are posted by website users, in reference to a specific play. A review�
      4. Play List <p>
 A play list represents an arbitrary, named, partially ordered collection of plays. The list’s indices are nullable, and a null index denotes the play belongs to an unordered collection at the end of the list. Lists exist in a few places throughout the system: The lists of plays run each night, and the ranked list are examples. Note that the plays run each night never change, but the indices of the ranked plays do.
 
- 2. JSON Representation <p>
+ 3. JSON Representation <p>
      1. API Endpoints: <p>
 <pre>/api/plays/<play_id> - supports: GET
 /api/plays/<play_id>/image.jpg - supports: GET
 /api/plays/<play_id>/reviews - supports: POST, GET
 /api/plays-lists/<list_id> - supports: GET</pre>
 
-Play
+     2. Play <p>
 Retrieving a play includes all related data, with the exception of its image. the image is served separately, and the target url is part of the play object body.
-
-GET /api/plays/<play_id>
+<pre>GET /api/plays/<play_id>
 {
     "id": "romeo-and-juliet",
     "title": "Romeo & Juliet",
@@ -119,30 +118,29 @@ GET /api/plays/<play_id>
     "description": "A Retro 60's sci-fi take on Shakespeare's classic.",
     "imageUrl": "api/plays/romeo-and-juliet/image.jpg",
     "rank": 3
-}
-Review
-Inbound
-When posted to the server, a review contains only the submitted text. The server will add the timestamp and rating before persisting it to the database.
+}</pre>
 
-POST /api/plays/<play_id>/reviews
+     3. Review <p>
+         1. Inbound <p>
+When posted to the server, a review contains only the submitted text. The server will add the timestamp and rating before persisting it to the database.
+<pre>POST /api/plays/<play_id>/reviews
 {
     "text": "This play was :-)"
-}
-Outbound
+}</pre>
+         2. Outbound <p>
 When retrieved, the reviews will contain their timestamp (in ISO 8601 compliant format) for the sake of ordering on the client side. The explicit rating, however, will never be shown to the user. (Recall that plays will only be ranked relatively, not rated independently. Each play’s reviews will come back in a collection, and a POST (from above) will return a single record in the same format.
-
-GET /api/plays/<play_id>/reviews
+<pre>GET /api/plays/<play_id>/reviews
 [
     {
         "text": "This play was :-)",
         "date": "2015-09-27T22:54:00"
     },
     ...
-]
-Play List
-A play list is a json collection of entries, each of which includes a play and an index.  Note that the list index will be nullable (equivalently, omittable). Though the method of generating play lists may differ at the server level, those differences are below the JSON level, and each list will be displayed to the client in the same format.
+]</pre>
 
-GET /api/plays-lists/<list_id>
+     4. Play List <p>
+A play list is a json collection of entries, each of which includes a play and an index.  Note that the list index will be nullable (equivalently, omittable). Though the method of generating play lists may differ at the server level, those differences are below the JSON level, and each list will be displayed to the client in the same format.
+<pre>GET /api/plays-lists/<list_id>
 [
 {
     "index": 1,
@@ -158,78 +156,78 @@ GET /api/plays-lists/<list_id>
     }    
 },
 ...
-]
-Database Representation
-Database diagram
+]</pre>
 
-Play
+ 4. Database Representation
+     1. Database diagram
+
+     2. Play <p>
 The play table will be (from the web app’s perspective) static. Thus, the table can only hold non-changing information about the play, as reflected in the diagram above. The two titles refer to the verbose, human readable title (“Romeo & Juliet”) which will be displayed in the HTML and the lowercase, hyphen-separated url_title (“romeo-and-juliet”) which will be incorporated into page and API paths. Each play’s rank will not be included in this table. Instead, it will be extracted from the review table. This table will only be modified by system administrators.
-Review
+     3. Review <p>
 The review table will will store a record for each play review. Each review will be referentially tied to a specific play. Reveiw insertion will own most of the database-side processing, and the review table will own the play’s ratings:
 Reviews are inserted into the database via a stored procedure, which averages the ratings for all reviews of the specified play and includes that average rating in the review’s play_rating, additionally timestamping the review. To handle concurrent reviews, this procedure is locking and atomic. Each play’s current rating is then extracted by selecting the play_rating of the most recent review of that play.
-Play List
+     4. Play List <p>
 Only some play lists are persistent: The list of plays run each day, or the unordered collection of all plays, for instance, are stored in the database. Others, like the list ordered by popularity, are instead generated at request-time. The lists contained in this table are solely modified by database administrators.
 
-
-Web Page Storyboard and UI Mockup
-The main page will have an ordered list of plays, ordered according to their rating which was determined automatically using text analysis.
+5. **Web Page Storyboard and UI Mockup** <p>
+The main page will have an ordered list of plays, ordered according to their rating which was determined automatically using text analysis. <p>
 
-Clicking on a play directs the user to another page, which provides details for that play and shows its user reviews. There is also a box that allows the user to post their own review.
+Clicking on a play directs the user to another page, which provides details for that play and shows its user reviews. There is also a box that allows the user to post their own review. <p>
 
-If time allows, a landing page will also be implemented. The purpose of this page is to encourage users to post reviews. The page will display the plays in chronological order. When the user clicks a play, a popup will appear, allowing them to post a review. After the review is posted, they will be able to choose between rating another play, viewing the ranked list of plays, or viewing the play’s details page. 
-(This mockup uses placeholder images.) 
+If time allows, a landing page will also be implemented. The purpose of this page is to encourage users to post reviews. The page will display the plays in chronological order. When the user clicks a play, a popup will appear, allowing them to post a review. After the review is posted, they will be able to choose between rating another play, viewing the ranked list of plays, or viewing the play’s details page. <p>
 
-Restrictions, Limitations, and Constraints
-    This project is taking on a real world application but by no means has any funding behind it. To fully develop and deploy this software will take a lot of innovation on our part as well as the utilization of free and open source programs to help achieve the end goal.
-    Along with the limitation of funds, 20% of the project must be outsourced to another team. Instead of building the project entirely ourselves, there will have to be communication between teams as part of our project is outsourced and as part of another team’s project is given to us.
-    This project has a major time constraint for the end of the semester and the debut of the Ten! Ten! Ten! production.
+(This mockup uses placeholder images.) <p>
+
+6. **Restrictions, Limitations, and Constraints** <p>
+    This project is taking on a real world application but by no means has any funding behind it. To fully develop and deploy this software will take a lot of innovation on our part as well as the utilization of free and open source programs to help achieve the end goal. <p>
+    Along with the limitation of funds, 20% of the project must be outsourced to another team. Instead of building the project entirely ourselves, there will have to be communication between teams as part of our project is outsourced and as part of another team’s project is given to us. <p>
+    This project has a major time constraint for the end of the semester and the debut of the Ten! Ten! Ten! production. <p>
  
-Validation Criteria
+7. **Validation Criteria** <p>
 A documented website and database requirements for validation criteria will help provide a baseline for both validation and verification of functionality. The validation process cannot be completed without an established site requirements specification (see Requirement Section)
 
-Defect Prevention
-Website interface and database quality assurance needs to focus on preventing the introduction of defects into the site/database development process and not on trying to "test quality" after the site goes live. All testing is very limited in its ability to detect defects in code. The complexity of most website language options, and multiple standards, prevent testing of all possible environments with all possible combinations. All forms of development testing are a necessary activity at all levels. In all cases, testing is not sufficient to establish confidence that the website and database will be fit for its intended use. 
+ 1. Defect Prevention <p>
+Website interface and database quality assurance needs to focus on preventing the introduction of defects into the site/database development process and not on trying to "test quality" after the site goes live. All testing is very limited in its ability to detect defects in code. The complexity of most website language options, and multiple standards, prevent testing of all possible environments with all possible combinations. All forms of development testing are a necessary activity at all levels. In all cases, testing is not sufficient to establish confidence that the website and database will be fit for its intended use. <p>
 In order to establish that confidence, as the developers, we are going to use a mixture of methods and techniques to prevent and detect errors. Our method of testing will include the development environment (an application normally used by the average user), the language itself, and risks common to database environments. We will not be able to verify the user-end of the environment, but the database and website will be tested to assure best possible output.
 
-Classes of tests
-Browser View Options: Classes of testing will include an online testing service. Without the ability to setup all possible environments that a user might present to our server, an online automated testing service will help. The online service automatically captures full page screenshot images of the website in various browsers within various OS platforms. This option presents a preview of the website design in browsers with or without Flash, Java and JavaScript to provide possible user views. One service is known as browser-screenshots Browsershots. It is a tremendously widespread option that provides screenshots of your website within minutes of a request. This will allow us to test from the user’s point of view on different browsers and systems. 
+ 2. Classes of tests <p>
+*Browser View Options:* Classes of testing will include an online testing service. Without the ability to setup all possible environments that a user might present to our server, an online automated testing service will help. The online service automatically captures full page screenshot images of the website in various browsers within various OS platforms. This option presents a preview of the website design in browsers with or without Flash, Java and JavaScript to provide possible user views. One service is known as browser-screenshots Browsershots. It is a tremendously widespread option that provides screenshots of your website within minutes of a request. This will allow us to test from the user’s point of view on different browsers and systems. <p>
 
-Web Page Validator: A validator is a software program provided by w3schools to check a website against the web standards defined during the testing. Before starting the testing, the user can select the standard that were used for coding. When a validator is used to check HTML, XHTML or CSS documents, the service returns a list of errors found, according to the chosen standard. It also provides an option to show the error with corrections. It is a requirement to validate all web pages before publishing and deploying them. 
-http://www.w3schools.com/html/demo_html.asp
+*Web Page Validator:* A validator is a software program provided by w3schools to check a website against the web standards defined during the testing. Before starting the testing, the user can select the standard that were used for coding. When a validator is used to check HTML, XHTML or CSS documents, the service returns a list of errors found, according to the chosen standard. It also provides an option to show the error with corrections. It is a requirement to validate all web pages before publishing and deploying them. <p>
+http://www.w3schools.com/html/demo_html.asp <p>
 
-Data load testing tool: HammerDB is an open source database load testing and benchmarking tool for Oracle, SQL Server, TimesTen, PostgreSQL, Greenplum, Postgres Plus Advanced Server, MySQL,  Redis and Trafodion SQL on Hadoop.
-http://www.hammerdb.com/
+*Data load testing tool:* HammerDB is an open source database load testing and benchmarking tool for Oracle, SQL Server, TimesTen, PostgreSQL, Greenplum, Postgres Plus Advanced Server, MySQL,  Redis and Trafodion SQL on Hadoop. <p>
+http://www.hammerdb.com/ <p>
 
-Performance QA Testing: This site is trying to centralize efforts on performances QA testing: available hardware, available tools, and continuous benchmarking efforts of database systems. As the leader in PostgreSQL, it was created to allow members of the open source PostgreSQL community to have enterprise class hardware to test on before deployment. All testing within the open source community will include industry standard workloads: OLTP, DSS and BI. Other testing will be oriented to improve scalability and management of large data sets (loading, backups, restores, replication, etc).
-https://wiki.postgresql.org/wiki/Performance_QA_Testing
+*Performance QA Testing:* This site is trying to centralize efforts on performances QA testing: available hardware, available tools, and continuous benchmarking efforts of database systems. As the leader in PostgreSQL, it was created to allow members of the open source PostgreSQL community to have enterprise class hardware to test on before deployment. All testing within the open source community will include industry standard workloads: OLTP, DSS and BI. Other testing will be oriented to improve scalability and management of large data sets (loading, backups, restores, replication, etc). <p>
+https://wiki.postgresql.org/wiki/Performance_QA_Testing <p>
 
-Expected software response
+ 3. Expected software response <p>
 Each of the testing modules will provide us with error descriptions and user perspective to provide a clear understanding of project development progress. Each testing phase is performed at all stages of development to prevent any undesirable feature in the end product. 
-Land on an initial page
-Show plays and their current rankings
-Allow for reviews to be posted
+      * Land on an initial page
+      * Show plays and their current rankings
+      * Allow for reviews to be posted
 
-Performance requirements
+ 4. Performance requirements <p>
 The server and database connections should be heavy enough to handle many requests at one time, as well as service them at a fast pace. Both of these will be handled with little delay to the user.
-Requests to the server will be handled in under 4 seconds (not including the time to send the data over the internet).
-Restrict data input to qualified data
-Secure, not allowing SQL injection
+      * Requests to the server will be handled in under 4 seconds (not including the time to send the data over the internet).
+      * Restrict data input to qualified data
+      * Secure, not allowing SQL injection
  
-
-Appendices
-Technologies
-Database
+8. **Appendices**
+ 1. Technologies
+     1. Database <p>
 Statler’s will make use of a relational SQL database, implemented with PostgreSQL.
-Server
+     2. Server <p>
 We will write our server components in Python, using the Django framework. Two Django apps will run alongside each other, one serving the site’s web pages, and the other serving the application’s RESTful API.
-Client
+     3. Client <p>
 The client will be an HTML5 web app. Pages will be served as self-filling templates, and will fetch data from the API upon landing on the client. Layout will be assisted by the Bootstrap framework, and API consumption will be handled through jQuery.
-Administration
+     4. Administration <p>
 A unified, enterprise-grade product administration system is outside the scope of this project. SQL data generation and other administrative tasks will be completed ad-hoc, or supplemented with python scripts where appropriate.
-Product Strategies
+ 2. Product Strategies <p>
 Statler’s success hinges upon generating a nontrivial user-base. To support this effort, we hope to market alongside Ten! Ten! Ten! in the following ways:
-Postcard-sized advertisements, posted alongside Ten! Ten! Ten! posters across campus.
-Handouts at the door, on the night of the show.
-A show program note
-A mention in the announcements prior to the show
-We are currently communicating with the theater department to secure their approval and assistance.
+      * Postcard-sized advertisements, posted alongside Ten! Ten! Ten! posters across campus.
+      * Handouts at the door, on the night of the show.
+      * A show program note
+      * A mention in the announcements prior to the show
+    We are currently communicating with the theater department to secure their approval and assistance.
