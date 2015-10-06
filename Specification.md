@@ -1,4 +1,4 @@
-1. **Introduction** <p>
+1.**Introduction** <p>
 Project Statler is an online system that allows playgoers to review plays from Ten! Ten! Ten!, a production by the George Fox University theater department. The webpage uses sentiment analysis to automatically rank plays according to the sentiments users express in their reviews. Plays are displayed in an ordered list, with the most positively reviewed plays placed at the top of the list.
 
  1. Goals and objectives
@@ -19,7 +19,7 @@ Each year, George Fox University hosts Ten! Ten! Ten!, a showcase of the theater
  3. Major constraints <p>
 20% of the project must be outsourced to another team. This will add a level of complexity to our design by having to let someone else build part of our project.
  
-2. **Usage scenario**
+2.**Usage scenario**
 
  1. User profiles <p>
 Two primary user groups can make use of the software:
