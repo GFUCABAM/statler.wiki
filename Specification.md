@@ -1,7 +1,7 @@
 1. **Introduction** <p>
 Project Statler is an online system that allows playgoers to review plays from Ten! Ten! Ten!, a production by the George Fox University theater department. The webpage uses sentiment analysis to automatically rank plays according to the sentiments users express in their reviews. Plays are displayed in an ordered list, with the most positively reviewed plays placed at the top of the list.
 
-  1. Goals and objectives
+ 1. Goals and objectives
     1. Highest-level philosophical goals
        * To add an engaging, interactive element to Ten! Ten! Ten! playgoers’ experience
        * To provide Ten! Ten! Ten! directors and staff with valuable community feedback
@@ -37,7 +37,7 @@ The system must be sensitive to potential negative impacts on its users - partic
      1. Overly negative reviews
        1. Problem: <p>
 Any system which solicits honest reviews from the community at large is at risk of collecting overly negative or hostile reviews. This danger is magnified by the anonymous nature of the reviews. The system must avoid directing hatred towards the event’s contributors.
-        2. Proposed Mitigation <p>
+         2. Proposed Mitigation <p>
 Technology similar to that with which we gage positive/negative sentiment could be applied to the level of undue hostility. At the most basic levels, reviews could be scanned for profanity. If deemed necessary (see note below), we can investigate more sophisticated hate detection engines. An extreme option would be to manually approve reviews prior to display.
      1. Choosing Worst Plays
        1. Problem <p>
