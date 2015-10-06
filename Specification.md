@@ -8,7 +8,7 @@ Project Statler is an online system that allows playgoers to review plays from T
       * To add an engaging, interactive element to Ten! Ten! Ten! playgoers’ experience
       * To provide Ten! Ten! Ten! directors and staff with valuable community feedback
       * To create a beautiful, well-written, modern, standards-compliant web application which team members can take pride in.
-      *To provide Team CABAM with an authentic, educational, enriching software engineering experience
+      * To provide Team CABAM with an authentic, educational, enriching software engineering experience
 
   2. there
 
