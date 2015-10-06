@@ -171,11 +171,8 @@ Only some play lists are persistent: The list of plays run each day, or the unor
 
 5. **Web Page Storyboard and UI Mockup** <p>
 The main page will have an ordered list of plays, ordered according to their rating which was determined automatically using text analysis. <p>
-
 Clicking on a play directs the user to another page, which provides details for that play and shows its user reviews. There is also a box that allows the user to post their own review. <p>
-
 If time allows, a landing page will also be implemented. The purpose of this page is to encourage users to post reviews. The page will display the plays in chronological order. When the user clicks a play, a popup will appear, allowing them to post a review. After the review is posted, they will be able to choose between rating another play, viewing the ranked list of plays, or viewing the play’s details page. <p>
-
 (This mockup uses placeholder images.) <p>
 
 6. **Restrictions, Limitations, and Constraints** <p>
@@ -192,13 +189,10 @@ In order to establish that confidence, as the developers, we are going to use a 
 
  2. Classes of tests <p>
 *Browser View Options:* Classes of testing will include an online testing service. Without the ability to setup all possible environments that a user might present to our server, an online automated testing service will help. The online service automatically captures full page screenshot images of the website in various browsers within various OS platforms. This option presents a preview of the website design in browsers with or without Flash, Java and JavaScript to provide possible user views. One service is known as browser-screenshots Browsershots. It is a tremendously widespread option that provides screenshots of your website within minutes of a request. This will allow us to test from the user’s point of view on different browsers and systems. <p>
-
 *Web Page Validator:* A validator is a software program provided by w3schools to check a website against the web standards defined during the testing. Before starting the testing, the user can select the standard that were used for coding. When a validator is used to check HTML, XHTML or CSS documents, the service returns a list of errors found, according to the chosen standard. It also provides an option to show the error with corrections. It is a requirement to validate all web pages before publishing and deploying them. <p>
 http://www.w3schools.com/html/demo_html.asp <p>
-
 *Data load testing tool:* HammerDB is an open source database load testing and benchmarking tool for Oracle, SQL Server, TimesTen, PostgreSQL, Greenplum, Postgres Plus Advanced Server, MySQL,  Redis and Trafodion SQL on Hadoop. <p>
 http://www.hammerdb.com/ <p>
-
 *Performance QA Testing:* This site is trying to centralize efforts on performances QA testing: available hardware, available tools, and continuous benchmarking efforts of database systems. As the leader in PostgreSQL, it was created to allow members of the open source PostgreSQL community to have enterprise class hardware to test on before deployment. All testing within the open source community will include industry standard workloads: OLTP, DSS and BI. Other testing will be oriented to improve scalability and management of large data sets (loading, backups, restores, replication, etc). <p>
 https://wiki.postgresql.org/wiki/Performance_QA_Testing <p>
 
