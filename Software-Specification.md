@@ -234,4 +234,4 @@ Statler’s success hinges upon generating a nontrivial user-base. To support th
       * A show program note
       * A mention in the announcements prior to the show
 
-    We are currently communicating with the theater department to secure their approval and assistance.
+        We are currently communicating with the theater department to secure their approval and assistance.
