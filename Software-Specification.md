@@ -233,4 +233,5 @@ Statler’s success hinges upon generating a nontrivial user-base. To support th
       * Handouts at the door, on the night of the show.
       * A show program note
       * A mention in the announcements prior to the show
+
     We are currently communicating with the theater department to secure their approval and assistance.
