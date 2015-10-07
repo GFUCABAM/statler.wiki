@@ -50,8 +50,9 @@ We could avoid having a worst play by fuzzing the bottom results - probably the 
 3. **Functional Model and Description** <p>
 Statler consists of several client and server components, as well as communication infrastructure between them. <p>
 The website is based on a Representational State Transfer (REST) architecture. When a user visits the webpage, the web server sends the user the HTML and JavaScript code that make up the client-side application. Next,  this client-side application queries an API server for the data it needs to display. Depending on which web page is being displayed, the data requested may either be an ordered list of all plays, or the information and reviews about a specific play. <p>
-![System Architecture](https://cloud.githubusercontent.com/assets/12008786/10328309/ceb3426c-6c67-11e5-9c61-db65f686bffe.PNG)
+![System Architecture](https://cloud.githubusercontent.com/assets/12008786/10328309/ceb3426c-6c67-11e5-9c61-db65f686bffe.PNG) <p>
 This model has three levels: the client, the API server, and the database. (The app server is out of the picture once the page has been served.) Each of the layers can be broken down into a number of communicating pieces: <p>
+![UML](https://cloud.githubusercontent.com/assets/12008786/10328343/11ec28aa-6c68-11e5-9e13-f1e8d431927f.PNG) <p>
 When a review is posted, it is sent from the client-side application to the API server. The API server uses a sentiment evaluation function, which assigns a number to the review representing its positivity or negativity. The numbers associated with each review of a given play are averaged to determine the rank of that play. <p>
 A discussion of each of the functions on the API server level follows.
 
@@ -88,8 +89,8 @@ The system’s primary data objects consist of plays, lists of plays, and play r
 In this section, each data entity is described in concept at the domain level, and in implementation at the JSON and SQL levels.
 
  2. Domain Data Description <p>
-     1. Entity Relationship Diagram:
-
+     1. Entity Relationship Diagram: <p>
+![ERD](https://cloud.githubusercontent.com/assets/12008786/10328313/ced32474-6c67-11e5-9a27-9a5e32da3cc4.PNG)
 
      2. Play <p>
 A play represents a specific Ten! Ten! Ten! performance. It includes the play’s name, description, participants, and related information. Relationally, each play is part of one or more play lists and has a collection of reviews, from which its average rating is calculated. The derived rating, though a concrete number at the implementation level, never appears to the user on any objective scale. Instead, it is used solely to rank plays relatively.
@@ -160,7 +161,8 @@ A play list is a json collection of entries, each of which includes a play and a
 ]</pre>
 
  4. Database Representation
-     1. Database diagram
+     1. Database diagram: <p>
+![Database](https://cloud.githubusercontent.com/assets/12008786/10328344/12106fb2-6c68-11e5-93e3-9a4e99943700.PNG)
 
      2. Play <p>
 The play table will be (from the web app’s perspective) static. Thus, the table can only hold non-changing information about the play, as reflected in the diagram above. The two titles refer to the verbose, human readable title (“Romeo & Juliet”) which will be displayed in the HTML and the lowercase, hyphen-separated url_title (“romeo-and-juliet”) which will be incorporated into page and API paths. Each play’s rank will not be included in this table. Instead, it will be extracted from the review table. This table will only be modified by system administrators.
@@ -172,8 +174,13 @@ Only some play lists are persistent: The list of plays run each day, or the unor
 
 5. **Web Page Storyboard and UI Mockup** <p>
 The main page will have an ordered list of plays, ordered according to their rating which was determined automatically using text analysis. <p>
+![list of plays page](https://cloud.githubusercontent.com/assets/12008786/10328317/cee076b0-6c67-11e5-8e63-1f5d0807a429.png) <p>
 Clicking on a play directs the user to another page, which provides details for that play and shows its user reviews. There is also a box that allows the user to post their own review. <p>
+![play detail page](https://cloud.githubusercontent.com/assets/12008786/10328318/cee20598-6c67-11e5-92a3-4ea8d274d59b.png) <p>
 If time allows, a landing page will also be implemented. The purpose of this page is to encourage users to post reviews. The page will display the plays in chronological order. When the user clicks a play, a popup will appear, allowing them to post a review. After the review is posted, they will be able to choose between rating another play, viewing the ranked list of plays, or viewing the play’s details page. <p>
+![landing page](https://cloud.githubusercontent.com/assets/12008786/10328315/ced59a4c-6c67-11e5-8345-840e3c3af14c.png) <p>
+![landing page - post](https://cloud.githubusercontent.com/assets/12008786/10328310/cec67b20-6c67-11e5-823e-ec184827d7fb.png) <p>
+![landing page - done posting](https://cloud.githubusercontent.com/assets/12008786/10328316/ced5d49e-6c67-11e5-9d26-5fbf9a327ff3.png) <p>
 (This mockup uses placeholder images.) <p>
 
 6. **Restrictions, Limitations, and Constraints** <p>
@@ -190,6 +197,7 @@ In order to establish that confidence, as the developers, we are going to use a 
 
  2. Classes of tests <p>
 *Browser View Options:* Classes of testing will include an online testing service. Without the ability to setup all possible environments that a user might present to our server, an online automated testing service will help. The online service automatically captures full page screenshot images of the website in various browsers within various OS platforms. This option presents a preview of the website design in browsers with or without Flash, Java and JavaScript to provide possible user views. One service is known as browser-screenshots Browsershots. It is a tremendously widespread option that provides screenshots of your website within minutes of a request. This will allow us to test from the user’s point of view on different browsers and systems. <p>
+![Test Suite](https://cloud.githubusercontent.com/assets/12008786/10328314/ced34666-6c67-11e5-9ac4-063579155436.PNG) <p>
 *Web Page Validator:* A validator is a software program provided by w3schools to check a website against the web standards defined during the testing. Before starting the testing, the user can select the standard that were used for coding. When a validator is used to check HTML, XHTML or CSS documents, the service returns a list of errors found, according to the chosen standard. It also provides an option to show the error with corrections. It is a requirement to validate all web pages before publishing and deploying them. <p>
 http://www.w3schools.com/html/demo_html.asp <p>
 *Data load testing tool:* HammerDB is an open source database load testing and benchmarking tool for Oracle, SQL Server, TimesTen, PostgreSQL, Greenplum, Postgres Plus Advanced Server, MySQL,  Redis and Trafodion SQL on Hadoop. <p>
