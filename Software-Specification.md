@@ -130,7 +130,7 @@ When posted to the server, a review contains only the submitted text. The server
     "text": "This play was :-)"
 }</pre>
          2. Outbound <p>
-When retrieved, the reviews will contain their timestamp (in ISO 8601 compliant format) for the sake of ordering on the client side. The explicit rating, however, will never be shown to the user. (Recall that plays will only be ranked relatively, not rated independently. Each play’s reviews will come back in a collection, and a POST (from above) will return a single record in the same format.
+When retrieved, the reviews will contain their timestamp (in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) compliant format) for the sake of ordering on the client side. The explicit rating, however, will never be shown to the user. (Recall that plays will only be ranked relatively, not rated independently. Each play’s reviews will come back in a collection, and a POST (from above) will return a single record in the same format.
 <pre>GET /api/plays/<play_id>/reviews
 [
     {
