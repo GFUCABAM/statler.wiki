@@ -50,7 +50,7 @@ We could avoid having a worst play by fuzzing the bottom results - probably the 
 3. **Functional Model and Description** <p>
 Statler consists of several client and server components, as well as communication infrastructure between them. <p>
 The website is based on a Representational State Transfer (REST) architecture. When a user visits the webpage, the web server sends the user the HTML and JavaScript code that make up the client-side application. Next,  this client-side application queries an API server for the data it needs to display. Depending on which web page is being displayed, the data requested may either be an ordered list of all plays, or the information and reviews about a specific play. <p>
-![](http://path/to/img.jpg) <p>
+![System Architecture](https://cloud.githubusercontent.com/assets/12008786/10328309/ceb3426c-6c67-11e5-9c61-db65f686bffe.PNG)
 This model has three levels: the client, the API server, and the database. (The app server is out of the picture once the page has been served.) Each of the layers can be broken down into a number of communicating pieces: <p>
 When a review is posted, it is sent from the client-side application to the API server. The API server uses a sentiment evaluation function, which assigns a number to the review representing its positivity or negativity. The numbers associated with each review of a given play are averaged to determine the rank of that play. <p>
 A discussion of each of the functions on the API server level follows.
