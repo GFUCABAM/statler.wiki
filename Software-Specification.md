@@ -45,7 +45,7 @@ If Statler gains sufficient user traction, being judged the best play could be q
          2. Proposed Mitigation <p>
 We could avoid having a worst play by fuzzing the bottom results - probably the bottom 50%. Thus, if we assume there are ten plays, the first five will appear with an ordered ranking, but the bottom five will all be unranked, and will be displayed at random.
 
-        Note: We are currently communicating with the theater department to determine the proper degree of caution in these areas.
+        *Note:* We are currently communicating with the theater department to determine the proper degree of caution in these areas.
 
 3. **Functional Model and Description** <p>
 Statler consists of several client and server components, as well as communication infrastructure between them. <p>
