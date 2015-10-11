@@ -7,3 +7,5 @@ Check the [Project Roles](https://github.com/GFUCABAM/statler/wiki/Project-Roles
 The [Software Specification](https://github.com/GFUCABAM/statler/wiki/Software-Specification) will guide software development.
 
 Get started with [[Things to Install]].
+
+Check out the [Django tutorial](https://docs.djangoproject.com/en/1.8/intro/tutorial01/).
