@@ -7,6 +7,9 @@
 * Django
 * psychopg2 (Python postgres driver)
 
+# Tutorial
+[This tutorial](https://docs.djangoproject.com/en/1.8/intro/tutorial01/) provides a fantastic, concise overview of how Django works.
+
 # Notes
 * All of these have windows installers, which is how I've set up my dev machine.
 * A virtual environment is probably the correct way to configure things, but figuring that out could take some work.
