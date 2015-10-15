@@ -1,7 +1,7 @@
 When you start or finish a coding session, do the following:
 
 1. Open Git Shell
-2. <code>cd <font color="blue">&lt;path of your working directory&gt;</font></code>
+2. <code>cd &lt;path of your working directory&gt;</code>
 3. Make sure you are on your own branch (the current branch is displayed in blue in the prompt)
 4. <code>git pull</code>
 5. <code>git merge dev</code>
