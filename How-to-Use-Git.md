@@ -1,4 +1,4 @@
-When you start or finish a coding session, and periodically while coding, do the following:
+When you start or finish a coding session, do the following:
 
 1. Open Git Shell
 2. <code>cd &lt;path of your working directory&gt;</code>
