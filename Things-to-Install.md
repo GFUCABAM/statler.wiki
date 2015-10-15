@@ -1,5 +1,5 @@
 # Development
-* PyCharm Professional (Free with student license)
+* PyCharm Professional (Free with [student license](https://www.jetbrains.com/student/))
 * Postgres
 
 # Libraries and such
