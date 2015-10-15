@@ -4,7 +4,7 @@
 
 # Libraries and such
 * [Python 3.4](https://www.python.org/downloads/release/python-343/) (3.5 is out, but the Postgres driver isn't ready for 3.5)
-* [Django](https://www.djangoproject.com/)
+* [Django](https://www.djangoproject.com/) (To install, open a command prompt and run <code>&lt;path of directory where Python is installed&gt;/Scripts/pip install Django==1.8.5</code>)
 * psychopg2 (Python postgres driver)
 
 # Tutorial
