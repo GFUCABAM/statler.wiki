@@ -10,6 +10,8 @@ When you start or finish a coding session, and periodically while coding, do the
 8. <code>git commit -m "&lt;some commit message&gt;"</code>
 9. <code>git push</code>
 
+At any time, you can use <code>git status</code> to see what's going on with git.
+
 When you finish a feature, make a pull request:
 
 1. Go to https://github.com/GFUCABAM/statler
