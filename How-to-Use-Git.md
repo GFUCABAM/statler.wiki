@@ -5,7 +5,7 @@ When you start or finish a coding session, and periodically while coding, do the
 3. <code>git checkout &lt;your name&gt;</code>
 4. <code>git pull</code>
 5. <code>git merge dev</code>
-6. Fix any conflicts in the files by editing them with a text editor
+6. If there are conflicts, fix them by editing the files with a text editor
 7. <code>git add -A</code>
 8. <code>git commit -m "&lt;some commit message&gt;"</code>
 9. <code>git push</code>
