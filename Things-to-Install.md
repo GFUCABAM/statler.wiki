@@ -3,7 +3,7 @@
 * [PostgreSQL](http://www.postgresql.org/download/windows/)
 
 # Libraries and such
-* Python 3.4 (3.5 is out, but the Postgres driver isn't ready for 3.5)
+* [Python 3.4](https://www.python.org/downloads/release/python-343/) (3.5 is out, but the Postgres driver isn't ready for 3.5)
 * Django
 * psychopg2 (Python postgres driver)
 
