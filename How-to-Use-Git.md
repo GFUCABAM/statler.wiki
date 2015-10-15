@@ -4,12 +4,12 @@ Before you start a coding session, and periodically while coding, do the followi
 
 1. Open Git Shell
 2. <code>cd <path of your working directory></code>
-3. <pre>git checkout <your name></pre>
-4. <pre>git pull</pre>
-5. <pre>git merge dev</pre>
+3. <code>git checkout &lt;your name&gt;</code>
+4. <code>git pull</code>
+5. <code>git merge dev</code>
 6. fix any conflicts
-7. <pre>git add -A</pre>
-8. <pre>git commit -m "<some commit message>"</pre>
-9. <pre>git push</pre>
+7. <code>git add -A</code>
+8. <code>git commit -m "<some commit message>"</code>
+9. <code>git push</code>
 
 When you finish a feature, make a pull request (on the GitHub website).
