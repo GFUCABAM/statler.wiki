@@ -1,6 +1,6 @@
 # Development
 * PyCharm Professional (Free with [student license](https://www.jetbrains.com/student/))
-* Postgres
+* [PostgreSQL](http://www.postgresql.org/download/windows/)
 
 # Libraries and such
 * Python 3.4 (3.5 is out, but the Postgres driver isn't ready for 3.5)
