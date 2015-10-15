@@ -3,7 +3,7 @@
 Before you start a coding session, and periodically while coding, do the following:
 
 1. Open Git Shell
-2. <pre>cd <path of your working directory></pre>
+2. <code>cd <path of your working directory></code>
 3. <pre>git checkout <your name></pre>
 4. <pre>git pull</pre>
 5. <pre>git merge dev</pre>
