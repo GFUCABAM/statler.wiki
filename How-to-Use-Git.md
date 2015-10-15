@@ -16,4 +16,6 @@ When you finish a feature, make a pull request:
 2. Select your branch from the drop-down
 3. Click "Pull request"
 
+
+
 ![img_20151012_213155275](https://cloud.githubusercontent.com/assets/14076787/10445645/28d56d4e-712a-11e5-8e14-22cf361026d1.jpg)
