@@ -4,7 +4,7 @@ When you start or finish a coding session, do the following:
 2. <code>cd &lt;path of your working directory&gt;</code>
 3. Make sure you are on your own branch (the current branch is displayed in blue in the prompt)
 4. <code>git pull</code>
-5. <code>git merge dev</code>
+5. <code>git merge origin/dev</code>
 6. If there are conflicts, fix them by editing the files with a text editor
 7. <code>git add -A</code>
 8. <code>git commit -m "&lt;some commit message&gt;"</code>
