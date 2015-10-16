@@ -103,10 +103,10 @@ A play list represents an arbitrary, named, partially ordered collection of play
 
  3. JSON Representation <p>
      1. API Endpoints: <p>
-<pre>/api/plays/<play_id> - supports: GET
-/api/plays/<play_id>/image.jpg - supports: GET
-/api/plays/<play_id>/reviews - supports: POST, GET
-/api/plays-lists/<list_id> - supports: GET</pre>
+<pre>/api/plays/\<play_id\> - supports: GET
+/api/plays/\<play_id\>/image.jpg - supports: GET
+/api/plays/\<play_id\>/reviews - supports: POST, GET
+/api/plays-lists/\<list_id\> - supports: GET</pre>
 
      2. Play <p>
 Retrieving a play includes all related data, with the exception of its image. the image is served separately, and the target url is part of the play object body.
@@ -125,13 +125,13 @@ Retrieving a play includes all related data, with the exception of its image. th
      3. Review <p>
          1. Inbound <p>
 When posted to the server, a review contains only the submitted text. The server will add the timestamp and rating before persisting it to the database.
-<pre>POST /api/plays/<play_id>/reviews
+<pre>POST /api/plays/\<play_id\>/reviews
 {
     "text": "This play was :-)"
 }</pre>
          2. Outbound <p>
 When retrieved, the reviews will contain their timestamp (in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) compliant format) for the sake of ordering on the client side. The explicit rating, however, will never be shown to the user. (Recall that plays will only be ranked relatively, not rated independently. Each play’s reviews will come back in a collection, and a POST (from above) will return a single record in the same format.
-<pre>GET /api/plays/<play_id>/reviews
+<pre>GET /api/plays/\<play_id\>/reviews
 [
     {
         "text": "This play was :-)",
@@ -142,7 +142,7 @@ When retrieved, the reviews will contain their timestamp (in [ISO 8601](https://
 
      4. Play List <p>
 A play list is a json collection of entries, each of which includes a play and an index.  Note that the list index will be nullable (equivalently, omittable). Though the method of generating play lists may differ at the server level, those differences are below the JSON level, and each list will be displayed to the client in the same format.
-<pre>GET /api/plays-lists/<list_id>
+<pre>GET /api/plays-lists/\<list_id\>
 [
 {
     "index": 1,
