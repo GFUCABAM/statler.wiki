@@ -25,5 +25,5 @@ If <code>git push</code> gives you a long message starting with <code>warning: p
 
 You can make aliases for git commands. Create or modify the text file in your home directory named <code>.gitconfig</code> (no extension). My favorite alias displays a graph of commits. Add
 <pre>[alias]
-    graph = log --pretty=format:'%Cgreen%d%Creset %an-%s' --graph --all -10</pre>
+    graph = log --pretty=format:'%w(67,0,10)%Cred%d %Cgreen%an %Creset%s' --graph --all -10 --date-order</pre>
 to the <code>.gitconfig</code> file. Now try typing <code>git graph</code> at the prompt.
