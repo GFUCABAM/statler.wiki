@@ -15,8 +15,9 @@
 * A virtual environment is probably the correct way to configure things, but figuring that out could take some work.
 
 # Getting Stuff Up and Running
+On Windows
 1. set the password to '12345' during installation of PostgreSQL. If you made it something else, change it on step 5
-2. Start > All Programs > PostgreSQL 9.4 > pgAdmin III
+2. Go to Start > All Programs > PostgreSQL 9.4 > pgAdmin III
 3. double click 'PostgreSQL 9.4 (localhost:5432)' on the left pane
 4. enter password '12345' or whatever you made it during install
 5. (if you need to change the password to '12345', go to File > Change Password)
