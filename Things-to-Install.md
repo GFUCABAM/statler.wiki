@@ -26,7 +26,7 @@ On Windows
 7. enter name 'statler' and owner 'postgres' and click OK
 8. open command prompt
 9. <code>cd "&lt;path of working directory&gt;"</code>
-10. <code>python manage.py migrate</code>
+10. <code>python manage.py migrate</code> (if it says <code>'python' is not recognized as an internal or external command, operable program or batch file.</code>, add the python installation folder to your [path variable](http://geekswithblogs.net/renso/archive/2009/10/21/how-to-set-the-windows-path-in-windows-7.aspx).)
 11. <code>python manage.py createsuperuser</code> and fill out the prompts
 12. <code>python manage.py runserver</code>
 13. go to localhost:8000/ in a web browser
