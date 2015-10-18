@@ -5,7 +5,7 @@
 # Libraries and such
 * [Python 3.4](https://www.python.org/downloads/release/python-343/) (3.5 is out, but the Postgres driver isn't ready for 3.5)
 * [Django](https://www.djangoproject.com/). To install, open a command prompt and run <code>"C:\python34\Scripts\pip" install Django==1.8.5</code>. Replace <code>C:\python34</code> with the actual location where you installed Python 3.4.
-* [psycopg2](http://initd.org/psycopg/download/) (Python postgres driver)
+* [psycopg2](http://initd.org/psycopg/download/) (Python postgres driver) (install it [here](http://stickpeople.com/projects/python/win-psycopg/); once you download the installer, right click it and select run as administrator)
 
 # Tutorial
 [This tutorial](https://docs.djangoproject.com/en/1.8/intro/tutorial01/) provides a fantastic, concise overview of how Django works.
