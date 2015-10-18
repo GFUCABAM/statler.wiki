@@ -1,6 +1,6 @@
 When you start or finish a coding session, do the following:
 
-0. When starting a coding session, you might want to check for outstanding pull requests on GitHub. Merge them so you aren't modifying old code
+0. When starting a coding session, you might want to check for outstanding pull requests on GitHub. Merge them so you aren't modifying old code.
 1. Open Git Shell
 2. <code>cd &lt;path of your working directory&gt;</code>
 3. Make sure you are on your own branch (the current branch is displayed in the prompt)
@@ -20,5 +20,10 @@ When you finish a feature, make a pull request:
 3. Click "Pull request"
 
 If <code>git push</code> gives you a long message starting with <code>warning: push.default is unset</code>, enter <code>git config --global push.default simple</code>.
+
+You can make aliases for git commands. Create a text file in your home directory named <code>.gitconfig</code> (no extension). My favorite alias displays the graph of commits. Add
+<pre>[alias]
+    graph = log --pretty=format:'%h %Cgreen%d%Creset %an %s' --graph --all -10</pre>
+to the .gitconfig file. Now try typing <code>git graph</code> at the prompt. ([source](http://gitimmersion.com/lab_10.html))
 
 ![img_20151012_213155275](https://cloud.githubusercontent.com/assets/14076787/10445645/28d56d4e-712a-11e5-8e14-22cf361026d1.jpg)
