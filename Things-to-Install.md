@@ -13,3 +13,21 @@
 # Notes
 * All of these have windows installers, which is how I've set up my dev machine.
 * A virtual environment is probably the correct way to configure things, but figuring that out could take some work.
+
+# Getting Stuff Up and Running
+1. set the password to '12345' during installation of PostgreSQL. If you made it something else, change it on step 5
+2. Start > All Programs > PostgreSQL 9.4 > pgAdmin III
+3. double click 'PostgreSQL 9.4 (localhost:5432)' on the left pane
+4. enter password '12345' or whatever you made it during install
+5. (if you need to change the password to '12345', go to File > Change Password)
+6. right click 'databases' and click 'New Database...'
+7. enter name 'statler' and owner 'postgres' and click OK
+8. open command prompt
+9. <code>cd "&lt;path of working directory&gt;"</code>
+10. <code>python manage.py migrate</code>
+11. <code>python manage.py createsuperuser</code> and fill out the prompts
+12. <code>python manage.py runserver</code>
+13. go to localhost:8000/ in a web browser
+14. enter the credentials you created for <code>createsuperuser</code>
+15. click 'Plays', click 'Add Play' and add a play
+16. go to http://localhost:8000/plays/
