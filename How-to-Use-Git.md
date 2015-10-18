@@ -1,6 +1,6 @@
 When you start or finish a coding session, do the following:
 
-0. When starting a coding session, you might want to check if there are outstanding pull requests on GitHub, so you don't modify old code
+0. When starting a coding session, you might want to check for outstanding pull requests on GitHub. Merge them so you aren't modifying old code
 1. Open Git Shell
 2. <code>cd &lt;path of your working directory&gt;</code>
 3. Make sure you are on your own branch (the current branch is displayed in the prompt)
