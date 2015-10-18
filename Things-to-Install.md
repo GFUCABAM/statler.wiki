@@ -16,6 +16,7 @@
 
 # Getting Stuff Up and Running
 On Windows
+
 1. set the password to '12345' during installation of PostgreSQL. If you made it something else, change it on step 5
 2. Go to Start > All Programs > PostgreSQL 9.4 > pgAdmin III
 3. double click 'PostgreSQL 9.4 (localhost:5432)' on the left pane
