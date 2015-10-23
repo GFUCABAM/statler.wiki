@@ -19,7 +19,7 @@ On Windows
 
 1. set the password to '12345' during installation of PostgreSQL. If you made it something else, change it on step 5
 2. Launch Start > All Programs > PostgreSQL 9.4 > pgAdmin III
-3. double click 'PostgreSQL 9.4 (localhost:5432)' on the left pane
+3. double click 'PostgreSQL 9.4 (localhost:5432)' on the left pane. If that isn't there, see [here](http://www.postgresql.org/docs/current/static/creating-cluster.html).
 4. enter password '12345' or whatever you made it during install
 5. (if you need to change the password to '12345', go to File > Change Password)
 6. right click 'databases' and click 'New Database...'
