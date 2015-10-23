@@ -21,8 +21,7 @@ When you finish a feature, make a pull request:
 
 If <code>git push</code> gives you a long message starting with <code>warning: push.default is unset</code>, enter <code>git config --global push.default simple</code>.
 
-![img_20151012_213155275](https://cloud.githubusercontent.com/assets/14076787/10445645/28d56d4e-712a-11e5-8e14-22cf361026d1.jpg)
-
+### Aliases
 You can make aliases for git commands. Create or modify the text file in your home directory named <code>.gitconfig</code> (no extension). My favorite alias displays a graph of commits. Add
 <pre>[alias]
     graph = log --pretty=format:'%w(67,0,10)%Cred%d %Cgreen%an %Creset%s' --graph --all -10 --date-order</pre>
