@@ -5,14 +5,12 @@ Software Specification:<br>1. [Introduction](https://github.com/GFUCABAM/statler
 5. [Storyboard and UI Mockup](https://github.com/GFUCABAM/statler/wiki/Web-Page-Storyboard-and-UI-Mockup)<br>
 6. [Constraints](https://github.com/GFUCABAM/statler/wiki/Restrictions,-Limitations,-and-Constraints)<br>
 7. [Validation Criteria](https://github.com/GFUCABAM/statler/wiki/Validation-Criteria)<br>
-8. [Appendices](https://github.com/GFUCABAM/statler/wiki/Software-Specification-Appendices)<br>
+8. [Appendices](https://github.com/GFUCABAM/statler/wiki/Software-Specification-Appendices)
+
+Documentation and Tutorials:<br>1. [How to Use Git](https://github.com/GFUCABAM/statler/wiki/How-to-Use-Git)<br>
+2. [Things to Install](https://github.com/GFUCABAM/statler/wiki/Things-to-Install)<br>
+3. [URL Routing Diagram](https://github.com/GFUCABAM/statler/wiki/URL-Routing-Diagram)
 
 [Project Schedule](https://github.com/GFUCABAM/statler/wiki/Master-Plan)
 
 [Project Roles](https://github.com/GFUCABAM/statler/wiki/Project-Roles)
-
-[How to Use Git](https://github.com/GFUCABAM/statler/wiki/How-to-Use-Git)
-
-[Things to Install](https://github.com/GFUCABAM/statler/wiki/Things-to-Install)
-
-[URL Routing Diagram](https://github.com/GFUCABAM/statler/wiki/URL-Routing-Diagram)
