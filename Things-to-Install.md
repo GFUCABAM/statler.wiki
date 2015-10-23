@@ -32,4 +32,4 @@ On Windows
 13. go to localhost:8000/admin/ in a web browser
 14. enter the credentials you created for <code>createsuperuser</code>
 15. click 'Plays', click 'Add Play' and add a play
-16. go to http://localhost:8000/plays/
+16. go to http://localhost:8000/
