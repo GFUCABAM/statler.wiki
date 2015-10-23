@@ -1,5 +1,4 @@
-Software Specification:<br>
- 1. [Introduction](https://github.com/GFUCABAM/statler/wiki/Software-Specification-Introduction)
+Software Specification:<br> 1. [Introduction](https://github.com/GFUCABAM/statler/wiki/Software-Specification-Introduction)
  2. [Usage Scenario](https://github.com/GFUCABAM/statler/wiki/Usage-Scenario)
  3. [Functional Model](https://github.com/GFUCABAM/statler/wiki/Functional-Model)
  4. [Data Model](https://github.com/GFUCABAM/statler/wiki/Data-Model)
