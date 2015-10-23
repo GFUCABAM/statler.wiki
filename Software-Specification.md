@@ -106,7 +106,7 @@ A play list represents an arbitrary, named, partially ordered collection of play
 <pre>/api/play/&lt;play_id&gt; - supports: GET
 /api/play/&lt;play_id&gt;/image.jpg - supports: GET
 /api/play/&lt;play_id&gt;/reviews - supports: POST, GET
-/api/play-list/&lt;list_id&gt; - supports: GET</pre>
+/api/play-list/&lt;play_list_id&gt; - supports: GET</pre>
 
      2. Play <p>
 Retrieving a play includes all related data, with the exception of its image. the image is served separately, and the target url is part of the play object body.
