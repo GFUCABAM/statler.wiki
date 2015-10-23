@@ -9,8 +9,9 @@ Software Specification:<br>1. [Introduction](https://github.com/GFUCABAM/statler
 
 Documentation and Tutorials:<br>1. [How to Use Git](https://github.com/GFUCABAM/statler/wiki/How-to-Use-Git)<br>
 2. [Things to Install](https://github.com/GFUCABAM/statler/wiki/Things-to-Install)<br>
-3. [Django tutorial](https://docs.djangoproject.com/en/1.8/intro/tutorial01/)<br>
-4. [URL Routing Diagram](https://github.com/GFUCABAM/statler/wiki/URL-Routing-Diagram)
+3. [Django Tutorial](https://docs.djangoproject.com/en/1.8/intro/tutorial01/)<br>
+4. [Tutorials for JavaScript and jQuery](https://github.com/GFUCABAM/statler/wiki/Tutorials-for-JavaScript-and-jQuery)<br>
+5. [URL Routing Diagram](https://github.com/GFUCABAM/statler/wiki/URL-Routing-Diagram)
 
 [Project Schedule](https://github.com/GFUCABAM/statler/wiki/Master-Plan)
 
