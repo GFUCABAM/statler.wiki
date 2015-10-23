@@ -19,6 +19,8 @@ When you finish a feature, make a pull request:
 2. Select your branch from the drop-down
 3. Click "Pull request"
 
+### Notes
+
 If <code>git push</code> gives you a long message starting with <code>warning: push.default is unset</code>, enter <code>git config --global push.default simple</code>.
 
 You can make aliases for git commands. See http://gitimmersion.com/lab_11.html.
