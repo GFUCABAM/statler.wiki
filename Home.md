@@ -1,3 +1,5 @@
+Welcome to the Statler wiki!
+
 **Software Specification:**<br>1. [Introduction](https://github.com/GFUCABAM/statler/wiki/Software-Specification-Introduction)<br>
 2. [Usage Scenario](https://github.com/GFUCABAM/statler/wiki/Usage-Scenario)<br>
 3. [Functional Model](https://github.com/GFUCABAM/statler/wiki/Functional-Model)<br>
