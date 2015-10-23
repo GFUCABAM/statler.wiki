@@ -1,11 +1,19 @@
 Welcome to the statler wiki!
 
-See the [Master Plan](https://github.com/GFUCABAM/statler/wiki/Master-Plan) for a project schedule.
+Software Specification:<br>1. [Introduction](https://github.com/GFUCABAM/statler/wiki/Software-Specification-Introduction)<br>
+2. [Usage Scenario](https://github.com/GFUCABAM/statler/wiki/Usage-Scenario)<br>
+3. [Functional Model](https://github.com/GFUCABAM/statler/wiki/Functional-Model)<br>
+4. [Data Model](https://github.com/GFUCABAM/statler/wiki/Data-Model)<br>
+5. [Storyboard and UI Mockup](https://github.com/GFUCABAM/statler/wiki/Web-Page-Storyboard-and-UI-Mockup)<br>
+6. [Constraints](https://github.com/GFUCABAM/statler/wiki/Restrictions,-Limitations,-and-Constraints)<br>
+7. [Validation Criteria](https://github.com/GFUCABAM/statler/wiki/Validation-Criteria)<br>
+8. [Appendices](https://github.com/GFUCABAM/statler/wiki/Software-Specification-Appendices)
 
-Check the [Project Roles](https://github.com/GFUCABAM/statler/wiki/Project-Roles) page to see who's in charge of what.
+Documentation and Tutorials:<br>1. [How to Use Git](https://github.com/GFUCABAM/statler/wiki/How-to-Use-Git)<br>
+2. [Things to Install](https://github.com/GFUCABAM/statler/wiki/Things-to-Install)<br>
+3. [Django tutorial](https://docs.djangoproject.com/en/1.8/intro/tutorial01/)<br>
+4. [URL Routing Diagram](https://github.com/GFUCABAM/statler/wiki/URL-Routing-Diagram)
 
-The [Software Specification](https://github.com/GFUCABAM/statler/wiki/Software-Specification) will guide software development.
+[Project Schedule](https://github.com/GFUCABAM/statler/wiki/Master-Plan)
 
-Get started with [[Things to Install]].
-
-Check out the [Django tutorial](https://docs.djangoproject.com/en/1.8/intro/tutorial01/).
+[Project Roles](https://github.com/GFUCABAM/statler/wiki/Project-Roles)
