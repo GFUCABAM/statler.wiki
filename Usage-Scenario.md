@@ -15,11 +15,10 @@ The system must be sensitive to potential negative impacts on its users - partic
          1. Problem <p>
 Any system which solicits honest reviews from the community at large is at risk of collecting overly negative or hostile reviews. This danger is magnified by the anonymous nature of the reviews. The system must avoid directing hatred towards the event’s contributors.
          2. Proposed Mitigation <p>
-Technology similar to that with which we gage positive/negative sentiment could be applied to the level of undue hostility. At the most basic levels, reviews could be scanned for profanity. If deemed necessary (see note below), we can investigate more sophisticated hate detection engines. An extreme option would be to manually approve reviews prior to display.
+On each play's page, we will display only the top few (likely two) reviews, selected based on review positivity and quality. We can implement a quality-testing solution, similar to the positive/negative sentiment solution, to cull the highest-quality positive reviews from each play's collection of reviews.
      1. Choosing Worst Plays
          1. Problem <p>
 If Statler gains sufficient user traction, being judged the best play could be quite a positive achievement. Unfortunately, being judged the worst play could be similarly negative. We don’t wish to expose participants to degrees of criticism outside the theater department’s comfort zone.
          2. Proposed Mitigation <p>
-We could avoid having a worst play by fuzzing the bottom results - probably the bottom 50%. Thus, if we assume there are ten plays, the first five will appear with an ordered ranking, but the bottom five will all be unranked, and will be displayed at random.
+We could avoid having a worst play by fuzzing the bottom results - probably the bottom 50%. Thus, if we assume there are ten plays, the first five will appear with an ordered ranking, but the bottom five will all be unranked, and will be displayed at random. We will also rank the top two plays from each night, and display the top five plays overall at the conclusion of the second night.
 
-    *Note:* We are currently communicating with the theater department to determine the proper degree of caution in these areas.
