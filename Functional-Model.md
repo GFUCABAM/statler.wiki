@@ -27,7 +27,7 @@ This function will handle API calls to post a review. (These calls originate whe
 There could be a race condition due to asynchronous requests from users posting reviews at the same time. This would manifest itself by causing the play’s rating to become corrupted. One possible solution is to implement the averaging function at the database level, to make it transactional.
 
  4. Function for rating a review
-     1. Function summary
+     1. Function summary <p>
 This function will accept a review’s text and return a corresponding rating based on the language API.
-     2. Processing narrative (PSPEC) for function
+     2. Processing narrative (PSPEC) for function <p>
 Accepts the review from the “post review” function and assigns it a rating. Returns this rating back to the caller. The rating may be calculated with the aid of an open-source library. One such library is at https://github.com/vivekn/sentiment. 
