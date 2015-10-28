@@ -12,10 +12,6 @@
              *  Detail about the plug in question see site 
              * http://restforchrome.blogspot.com/?view=classic
 
-3. Go to Chrome Web Store to install this application. 
-             * Source code can be found at Google Code Hosting under Apache License. 
-             * Application blog: http://restforchrome.blogspot.com/ 
-4. Install Google Chrome's Plugin called Postman
-            * Go to webstore to install free plugins
-            * https://chrome.google.com/webstore/search/postman
+3. Install Postman Plugin
 
+         * https://www.youtube.com/watch?v=8veXJ9YGlFI
