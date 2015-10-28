@@ -1,7 +1,7 @@
                                 **<pre><code>Some Good Sites to Use</code></pre>**
 
 ***
-
+1. Nibbler Site
 
 bq. Nibbler is a free tool for testing websites. Enter the address of any website and Nibbler will give you a report scoring the website out of 10 for key areas, including accessibility, SEO, social media and technology. Nibbler is completely free, but limited to one report per week.
 
@@ -14,3 +14,10 @@ bq. WebPagetest is a tool that was originally developed by AOL for use internall
 
         * http://www.webpagetest.org/
 
+2. Web Page Analyzer - 0.98 - from Website Optimization
+
+bq.  Free Website Performance Tool and Web Page Speed Analysis
+
+Try our free web site speed test to improve website performance. Enter a URL below to calculate page size, composition, and download time. The script calculates the size of individual elements and sums up each type of web page component. Based on these page characteristics the script then offers advice on how to improve page load time. The script incorporates the latest best practices from Website Optimization Secrets, web page size guidelines and trends, and web site optimization techniques into its recommendations.
+
+     * http://www.websiteoptimization.com/services/analyze/
