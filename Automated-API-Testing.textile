@@ -1,0 +1,16 @@
+                                **<pre><code>Some Good Sites to Use</code></pre>**
+
+***
+
+
+bq. Nibbler is a free tool for testing websites. Enter the address of any website and Nibbler will give you a report scoring the website out of 10 for key areas, including accessibility, SEO, social media and technology. Nibbler is completely free, but limited to one report per week.
+
+        * http://nibbler.silktide.com/en_US
+
+bq. WebPagetest is an open source project that is primarily being developed and supported by Google as part of our efforts to make the web faster.
+
+bq. WebPagetest is a tool that was originally developed by AOL for use internally and was open-sourced in 2008 under a BSD license. The platform is under active development on GitHub and is also packaged up periodically and available for download if you would like to run your own instance.
+
+
+        * http://www.webpagetest.org/
+
