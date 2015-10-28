@@ -1,7 +1,10 @@
-New Request From Ten Ten Ten
-1.On each play's page, we will display only the top few (we discussed two) reviews, selected by review quality and encouraging-ness. 
-2.In addition to ranking the top 5 plays overall, we should rank the top two from each night. We'll probably only want the top five to go live at the conclusion of the second night.
-3.Though the reviews shouldn't all be viewable publicly, some directors will want a full report of all reviews for their play.
+# New Request From Ten Ten Ten
+
+1. On each play's page, we will display only the top few (we discussed two) reviews, selected by review quality and encouraging-ness. 
+
+2. In addition to ranking the top 5 plays overall, we should rank the top two from each night. We'll probably only want the top five to go live at the conclusion of the second night.
+
+3. Though the reviews shouldn't all be viewable publicly, some directors will want a full report of all reviews for their play.
 
 The main page will have an ordered list of plays, ordered according to their rating which was determined automatically using text analysis. <p>
 ![list of plays page](https://cloud.githubusercontent.com/assets/12008786/10328317/cee076b0-6c67-11e5-8e63-1f5d0807a429.png) <p>
