@@ -29,9 +29,11 @@
         * watch YouTube Video about product usage
         * **https://www.youtube.com/watch?v=lgMqLNTvkc4**
 
-5. Wizdler 
-   * **Parses the WSDL files and generates SOAP messages for you.**
-        # Wizdler
+5. Wizdler  **Parses the WSDL files and generates SOAP messages for you.**
 
    * Recognizes WSDL information on the page to show you the available services and operations. Click the operation to generate the SOAP requests and view the response. By clicking the service, you can download WSDL and external XSD files in single ZIP file.
+
+   * Go to store **https://chrome.google.com/webstore/**  
+   * search and install Wizdler
+
 
