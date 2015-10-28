@@ -15,3 +15,4 @@
 3. Install Postman Plugin
 
          * https://www.youtube.com/watch?v=8veXJ9YGlFI
+4. vREST - REST API Testing Tool
