@@ -16,6 +16,7 @@
 
          * https://www.youtube.com/watch?v=8veXJ9YGlFI
          * youtube.com/watch?v=-pBnP14IxiI
+         * watch usage video **https://www.youtube.com/watch?v=UQuIhm79GdY**
 
 4. vREST - REST API Testing Tool
        
