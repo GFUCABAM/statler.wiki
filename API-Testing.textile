@@ -18,5 +18,13 @@
 
 4. vREST - REST API Testing Tool
        
-         * bq. vREST is an automated REST API Testing Tool. This extension records HTTP requests and their responses in vREST application. This extension works as part of the hosted application vREST (http://vrest.io - An Online tool for Automated Testing, Mocking, Automated Recording and Specification of REST / RESTful / HTTP APIs). 
+         * vREST is an automated REST API Testing Tool. This extension records HTTP requests and their responses in vREST application. This extension works as part of the hosted application vREST (http://vrest.io - An Online tool for Automated Testing, Mocking, Automated Recording and Specification of REST / RESTful / HTTP APIs). 
+
+         *It is a very simple extension, which records the HTTP requests of web application under test and also records their parameters, headers, responses and it will automatically store them as test cases in vREST. It can be configured to filter out HTTP requests according to content type and URL pattern while recording.
+
+        * Go to the Chrome Store and search for vRest Apu Testing Tool
+        * Install the plugin the Chrome Browser
+        * watch YouTube Video about product usage
+        *https://www.youtube.com/watch?v=lgMqLNTvkc4
+
 
