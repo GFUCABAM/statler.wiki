@@ -1,5 +1,8 @@
-# API Testing With Google Chrome and their add-ons
-## Important: I will setup step for each option and a YouTube video. 
+                  **API Testing With Google Chrome and their add-ons**
+                  **Important: I will setup step for each option and a YouTube video**
+
+***
+
 
 1. Install Google Chrome on your system. 
            A. See Site
