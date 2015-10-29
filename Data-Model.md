@@ -23,7 +23,7 @@ A play list represents an arbitrary, named, partially ordered collection of play
 /api/play-list/&lt;play_list_id&gt; - supports: GET</pre>
 
      2. Play <p>
-Retrieving a play includes all related data, with the exception of its image. the image is served separately, and the target url is part of the play object body.
+Retrieving a play includes all related data, with the exception of its image. The image is served separately, and the target url is part of the play object body.
 <pre>GET /api/play/&lt;play_id&gt;
 {
     "id": "romeo-and-juliet",
@@ -44,7 +44,7 @@ When posted to the server, a review contains only the submitted text. The server
     "text": "This play was :-)"
 }</pre>
          2. Outbound <p>
-When retrieved, the reviews will contain their timestamp (in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) compliant format) for the sake of ordering on the client side. The explicit rating, however, will never be shown to the user. (Recall that plays will only be ranked relatively, not rated independently. Each play’s reviews will come back in a collection, and a POST (from above) will return a single record in the same format.
+When retrieved, the reviews will contain their timestamp (in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) compliant format) for the sake of ordering on the client side. The explicit rating, however, will never be shown to the user. (Recall that plays will only be ranked relatively, not rated independently.) Each play’s reviews will come back in a collection, and a POST (from above) will return a single record in the same format.
 <pre>GET /api/play/&lt;play_id&gt;/reviews
 [
     {
@@ -81,7 +81,8 @@ A play list is a json collection of entries, each of which includes a play and a
      2. Play <p>
 The play table will be (from the web app’s perspective) static. Thus, the table can only hold non-changing information about the play, as reflected in the diagram above. The two titles refer to the verbose, human readable title (“Romeo & Juliet”) which will be displayed in the HTML and the lowercase, hyphen-separated url_title (“romeo-and-juliet”) which will be incorporated into page and API paths. Each play’s rank will not be included in this table. Instead, it will be extracted from the review table. This table will only be modified by system administrators.
      3. Review <p>
-The review table will will store a record for each play review. Each review will be referentially tied to a specific play. Reveiw insertion will own most of the database-side processing, and the review table will own the play’s ratings:
+The review table will will store a record for each play review. Each review will be referentially tied to a specific play. Review insertion will own most of the database-side processing, and the review table will own the play’s ratings:
 Reviews are inserted into the database via a stored procedure, which averages the ratings for all reviews of the specified play and includes that average rating in the review’s play_rating, additionally timestamping the review. To handle concurrent reviews, this procedure is locking and atomic. Each play’s current rating is then extracted by selecting the play_rating of the most recent review of that play.
+In order to determine the top reviews for each play, any review with a high (arbitrarily determined) sentiment ranking will also be given a quality rating. (Reviews with lower sentiment ratings will keep a placeholder quality rating). Then, a play's top positive reviews will be checked against their respective quality ratings and the top two will be chosen as the top reviews for that play. These top reviews will be added to the /api/play/<play_id> endpoint.
      4. Play List <p>
 Only some play lists are persistent: The list of plays run each day, or the unordered collection of all plays, for instance, are stored in the database. Others, like the list ordered by popularity, are instead generated at request-time. The lists contained in this table are solely modified by database administrators.
