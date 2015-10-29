@@ -30,4 +30,6 @@ There could be a race condition due to asynchronous requests from users posting 
      1. Function summary <p>
 This function will accept a review’s text and return a corresponding rating based on the language API.
      2. Processing narrative (PSPEC) for function <p>
-Accepts the review from the “post review” function and assigns it a rating. Returns this rating back to the caller. The rating may be calculated with the aid of an open-source library. One such library is at https://github.com/vivekn/sentiment. 
+Accepts the review from the “post review” function and assigns it a rating. Returns this rating back to the caller. The rating will be calculated with the aid of an open-source library (https://github.com/vivekn/sentiment). An HTTP POST request will be sent to http://sentiment.vivekn.com/api/text/, which will return a json response of the form:
+{ "result": { "sentiment" : "Positive", "confidence" : 3.422451 } } 
+from which a ranking can be parsed and returned.
