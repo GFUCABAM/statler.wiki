@@ -1,3 +1,7 @@
+**[Project Schedule](https://github.com/GFUCABAM/statler/wiki/Master-Plan)**
+
+**[Project Roles](https://github.com/GFUCABAM/statler/wiki/Project-Roles)**
+
 **Software Specification:**<br>1. [Introduction](https://github.com/GFUCABAM/statler/wiki/Software-Specification-Introduction)<br>
 2. [Usage Scenario](https://github.com/GFUCABAM/statler/wiki/Usage-Scenario)<br>
 3. [Functional Model](https://github.com/GFUCABAM/statler/wiki/Functional-Model)<br>
@@ -14,7 +18,3 @@
 5. [URL Routing Diagram](https://github.com/GFUCABAM/statler/wiki/URL-Routing-Diagram)<br>
 6. [API Testing](https://github.com/GFUCABAM/statler/wiki/API-Testing)<br>
 7. [Automated API Testing](https://github.com/GFUCABAM/statler/wiki/Automated-API-Testing)
-
-**[Project Schedule](https://github.com/GFUCABAM/statler/wiki/Master-Plan)**
-
-**[Project Roles](https://github.com/GFUCABAM/statler/wiki/Project-Roles)**
