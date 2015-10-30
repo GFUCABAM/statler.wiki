@@ -1,2 +1,2 @@
-**** 1. We will be using the free option with Postman API testing.
+ *1. We will be using the free option with Postman API testing.*
    
