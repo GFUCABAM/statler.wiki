@@ -12,6 +12,8 @@
 3. [Django Tutorial](https://docs.djangoproject.com/en/1.8/intro/tutorial01/)<br>
 4. [JavaScript and jQuery Tutorials](https://github.com/GFUCABAM/statler/wiki/Tutorials-for-JavaScript-and-jQuery)<br>
 5. [URL Routing Diagram](https://github.com/GFUCABAM/statler/wiki/URL-Routing-Diagram)
+6. [API Testing](https://github.com/GFUCABAM/statler/wiki/API-Testing)
+7. [Automated API Testing](https://github.com/GFUCABAM/statler/wiki/Automated-API-Testing)
 
 **[Project Schedule](https://github.com/GFUCABAM/statler/wiki/Master-Plan)**
 
