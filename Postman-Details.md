@@ -16,4 +16,10 @@ Sync your data
 > 
 
 
- 
+***
+1. Go to the site for postman(note you have to log on to general use gmail account, not used for anything but scripting for API testing).
+
+2. account name is tententenreviews@gmail.com
+
+3. Password I will provide via in person or email directly to you. 
+
