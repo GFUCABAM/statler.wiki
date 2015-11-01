@@ -30,6 +30,5 @@ Sync your data
           1.  Search for Postman and Click on + add to Chrome
 
           2. After installing it, Click on Launch App. 
-
-          ![Postman App GUI](https://onedrive.live.com/?id=D942306B06784F0F%2184946&cid=D942306B06784F0F&group=0&parId=D942306B06784F0F%21157&o=OneUp)
+![Postman App GUI](https://onedrive.live.com/id=D942306B06784F0F%2184946&cid=D942306B06784F0F&group=0&parId=D942306B06784F0F%21157&o=OneUp)
 
