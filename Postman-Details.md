@@ -26,7 +26,9 @@ Sync your data
 4. Don't worry about the cost of the program and I can get the next option up if anyone desires to use the next plan option. It is about getting the testing done, not the cost.
 
 5. Install Postman to your Chrome Browser. (https://chrome.google.com/webstore/category/apps) 
-          a. Search for Postman and Click on + add to Chrome
-          b. After installing it, Click on Luanch App. 
+
+          1.  Search for Postman and Click on + add to Chrome
+
+          2. After installing it, Click on Launch App. 
 
 
