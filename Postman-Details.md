@@ -31,4 +31,5 @@ Sync your data
 
           2. After installing it, Click on Launch App. 
 
+          ![Postman App GUI](https://onedrive.live.com/?id=D942306B06784F0F%2184946&cid=D942306B06784F0F&group=0&parId=D942306B06784F0F%21157&o=OneUp)
 
