@@ -32,3 +32,8 @@ Sync your data
           2. After installing it, Click on Launch App. 
           
 https://onedrive.live.com/embed?cid=D942306B06784F0F&resid=D942306B06784F0F%2184946&authkey=AOQHZhtVGwLSHoY
+
+
+
+
+6. Go to and setup proxy for your request in Chrome
