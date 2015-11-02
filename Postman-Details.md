@@ -27,7 +27,13 @@ Sync your data
 
 5. Install Postman to your Chrome Browser. (https://chrome.google.com/webstore/category/apps) 
 
-          1.  Search for Postman and Click on + add to Chrome
+          1.  Search for Postman and Click on + add to Chrome Browser
+          
+          2.  postman Interceptor added it to your Chrome Browser
+    
+          3. postman launcher  added it to your Chrome Browser.
+
+          4. postman REST Client Shortcut added it to your Chrome Browser.
 
           2. After installing it, Click on Launch App. 
           
