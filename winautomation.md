@@ -1,3 +1,10 @@
+1. Go to my shared folder and download the windows ver of the application.
+
+2. Install application and close it.
+
+3. take WinAutomation.ServiceAgent.exe from the application folder and copy it to the installation folder to run the application. 
+
+
 WinAutomation Professional
 
 WinAutomation is the most advanced Windows Automation app, featuring a Macro Recorder and a Web Recorder. Control your computer in a totally new way. You don't need to be a programmer, yet you will be able to automate even the most complex tasks. 
