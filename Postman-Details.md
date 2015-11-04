@@ -74,5 +74,6 @@ and follow the instruction on installation of secondary accessory to postman.
 9. If you are running Windows or IOS  please visit https://nodejs.org/en/download/ to install the application for the javascript engine to assisting testing. 
  https://nodejs.org/en/
 
+10. Windows installation and Mac IOS should not be too difficult to install on our system. Please use default setting and install as you would install all other programs. 
 
          
