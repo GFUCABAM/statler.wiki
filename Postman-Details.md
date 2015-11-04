@@ -41,3 +41,9 @@ https://onedrive.live.com/embed?cid=D942306B06784F0F&resid=D942306B06784F0F%2184
 
 
 # *Install Jenkins*
+
+Account information about jenkins site
+
+Username:	mosesnijmeh
+Email:	mosesnijmeh@yahoo.com
+Full Name:	moses nijmeh
