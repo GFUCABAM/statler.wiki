@@ -85,3 +85,6 @@ and follow the instruction on installation of secondary accessory to postman.
 
 11. Go to https://www.getpostman.com/collections/c9b449c7bbb1c28546b1 to get demo sample runs from Newman Collections.
 
+12. Jenkins exposes an interface at http://localhost:8080
+
+13. After going to an open browser and typing http://localhost:8080 Create a new job by clicking on the “New Item” link on the left sidebar. Then select a “Freestyle Project” from the options shown. I am calling my project  TenTenTenreivews.com.
