@@ -62,9 +62,12 @@ C. Full Name:	Moses Nijmeh
 
 4. extract the jenkins-1.636.zip or jenkins-1.636.pkg based on your operating system.
 
-5. Windows installation should be the normal process of selecting the default and installing options.
+5. Windows installation should be the normal process of selecting the default and installing options using setup.exe. 
 
-6. 
+6. Linux and Ubuntu please go to  https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
+and follow the instruction on installation of secondary accessory to postman. 
+
+7. 
 
 
          
