@@ -40,6 +40,4 @@ Sync your data
 https://onedrive.live.com/embed?cid=D942306B06784F0F&resid=D942306B06784F0F%2184946&authkey=AOQHZhtVGwLSHoY
 
 
-
-
-6. See Jenkins to install second part. 
+*Install Jenkins*
