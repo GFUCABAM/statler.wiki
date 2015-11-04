@@ -44,8 +44,12 @@ https://onedrive.live.com/embed?cid=D942306B06784F0F&resid=D942306B06784F0F%2184
 
 Account information about jenkins site
 
-1. Username:	mosesnijmeh
+A. Username:	mosesnijmeh
 
-2. Email:	mosesnijmeh@yahoo.com
+B. Email:	mosesnijmeh@yahoo.com
 
-3. Full Name:	moses nijmeh
+C. Full Name:	Moses Nijmeh
+
+
+
+
