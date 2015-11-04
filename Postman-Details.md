@@ -67,7 +67,12 @@ C. Full Name:	Moses Nijmeh
 6. Linux and Ubuntu please go to  https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
 and follow the instruction on installation of secondary accessory to postman. 
 
-7. 
+7.Install NodeJS and npm. Newman is written in NodeJS and we distribute the official copy through npm. 
+
+8.  Follow the instructions for Linux to install nodejs and npm here: https://docs.npmjs.com/getting-started/installing-node
+
+9. If you are running Windows or IOS  please visit https://nodejs.org/en/download/ to install the application for the javascript engine to assisting testing. 
+ https://nodejs.org/en/
 
 
          
