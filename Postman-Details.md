@@ -1,4 +1,4 @@
- *1. We will be using the free option with Postman API testing.*
+###  *1. We will be using the free option with Postman API testing.*
      *A. Current option is the Basic $ 0 per person, forever.*
      *B. Options: Basic includes all these awesome features! 
 > 
@@ -40,4 +40,4 @@ Sync your data
 https://onedrive.live.com/embed?cid=D942306B06784F0F&resid=D942306B06784F0F%2184946&authkey=AOQHZhtVGwLSHoY
 
 
-*Install Jenkins*
+# *Install Jenkins*
