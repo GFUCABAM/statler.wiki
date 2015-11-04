@@ -42,6 +42,11 @@ https://onedrive.live.com/embed?cid=D942306B06784F0F&resid=D942306B06784F0F%2184
 
 # *Install Jenkins*
 
+In this tutorial, we are going to use Jenkins as an example. The same steps apply everywhere though. Jenkins is one of the most popular continuous integration servers available right now. Jenkins primary goal is to help you build and test software projects continuously. You can also monitor executions of externally run jobs too.
+
+Newman and Jenkins are a perfect match. Lets start setting this up. We are using Ubuntu as a target OS as in most cases your CI server would be running on a remote Linux machine.
+
+
 Account information about jenkins site
 
 A. Username:	mosesnijmeh
@@ -76,4 +81,4 @@ and follow the instruction on installation of secondary accessory to postman.
 
 10. Windows installation and Mac IOS should not be too difficult to install on our system. Please use default setting and install as you would install all other programs. 
 
-         
+   
