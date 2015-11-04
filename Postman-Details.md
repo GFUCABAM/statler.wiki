@@ -42,4 +42,4 @@ https://onedrive.live.com/embed?cid=D942306B06784F0F&resid=D942306B06784F0F%2184
 
 
 
-6. Go to and setup proxy for your request in Chrome
+6. See Jenkins to install second part. 
