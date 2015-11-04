@@ -42,7 +42,9 @@ https://onedrive.live.com/embed?cid=D942306B06784F0F&resid=D942306B06784F0F%2184
 
 # *Install Jenkins*
 
-In this tutorial, we are going to use Jenkins as an example. The same steps apply everywhere though. Jenkins is one of the most popular continuous integration servers available right now. Jenkins primary goal is to help you build and test software projects continuously. You can also monitor executions of externally run jobs too.
+The next logical step is hooking up Postman with your build system. This is where Newman, Postman’s command line companion comes in. Think of Newman as Postman’s Collection Runner engine that sends API requests, receives the response and then runs your tests against the response.
+
+In this tutorial, we are going to use Jenkins as an example. The same steps apply everywhere though. Jenkins is one of the most popular continuous integration servers available right now. Jenkins primary goal is to help you build and test software projects continuously. You can also monitor executions of externally-run jobs too.
 
 Newman and Jenkins are a perfect match. Lets start setting this up. We are using Ubuntu as a target OS as in most cases your CI server would be running on a remote Linux machine.
 
@@ -81,4 +83,5 @@ and follow the instruction on installation of secondary accessory to postman.
 
 10. Windows installation and Mac IOS should not be too difficult to install on our system. Please use default setting and install as you would install all other programs. 
 
-   
+11. Go to https://www.getpostman.com/collections/c9b449c7bbb1c28546b1 to get demo sample runs from Newman Collections.
+
