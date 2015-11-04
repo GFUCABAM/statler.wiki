@@ -83,8 +83,10 @@ and follow the instruction on installation of secondary accessory to postman.
 
 10. Windows installation and Mac IOS should not be too difficult to install on our system. Please use default setting and install as you would install all other programs. 
 
-11. Go to https://www.getpostman.com/collections/c9b449c7bbb1c28546b1 to get demo sample runs from Newman Collections.
+11. Go to https://www.getpostman.com/collections/11c20f4b32fc0719cc27 to get demo sample runs from Newman Collections.Note you have to have Postman running and open in the background. 
 
 12. Jenkins exposes an interface at http://localhost:8080
 
 13. After going to an open browser and typing http://localhost:8080 Create a new job by clicking on the “New Item” link on the left sidebar. Then select a “Freestyle Project” from the options shown. I am calling my project  TenTenTenreivews.com.
+
+14. Add a build step in the project by clicking Build Now. The build step executes a Shell command.
