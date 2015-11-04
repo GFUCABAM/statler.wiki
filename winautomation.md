@@ -1,4 +1,5 @@
-1. Go to my shared folder and download the windows ver of the application.
+1. Go to my shared folder and download the windows ver of the application.(https://drive.google.com/drive/u/1/folders/0B6nZWORC5v7aSXJyLUtMTXNma3M)
+             a. I have also shared the folder with you.
 
 2. Install application and close it.
 
