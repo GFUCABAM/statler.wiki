@@ -54,4 +54,17 @@ C. Full Name:	Moses Nijmeh
 
 
 1. Go to the download and installation site.(https://jenkins-ci.org/)
+
+2. On the right hand of the site, you will see the options for operating systems under the words
+"Native packages". 
+
+3. Select your operating system and ait for the download process to occur.
+
+4. extract the jenkins-1.636.zip or jenkins-1.636.pkg based on your operating system.
+
+5. Windows installation should be the normal process of selecting the default and installing options.
+
+6. 
+
+
          
