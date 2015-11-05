@@ -44,5 +44,6 @@ Postman Interceptor helps you send requests which use browser cookies through th
 It can also send headers which are normally restricted by Chrome but are critical for testing APIs. The Interceptor makes this process painless. Something that would have required a proxy earlier can now be achieved without any installation steps or extra configuration.
 
 
-7. ExtensionPostman - REST Client shortcut 
+7. Postman - REST Client shortcut
+           ExtensionPostman - REST Client shortcut 
 Postman - REST Client (shortcut) add a icon on toolbar to open extension page
