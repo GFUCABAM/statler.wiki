@@ -37,4 +37,12 @@
    * Go to store **https://chrome.google.com/webstore/**  
    * search and install Wizdler
 
+6. Postman Interceptor**
 
+                  a. Sends requests fired through the Postman chrome app.
+Postman Interceptor helps you send requests which use browser cookies through the Postman app. 
+It can also send headers which are normally restricted by Chrome but are critical for testing APIs. The Interceptor makes this process painless. Something that would have required a proxy earlier can now be achieved without any installation steps or extra configuration.
+
+
+7. ExtensionPostman - REST Client shortcut 
+Postman - REST Client (shortcut) add a icon on toolbar to open extension page
