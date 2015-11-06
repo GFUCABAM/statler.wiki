@@ -5,7 +5,7 @@
 * Details get endpoint
 
 # What we need by (11/26)
-* Get endpoint should return play lists, instead of all plays
+* Make play list GET endpoint return specific play lists
 * Improve serialization in GET endpoints
 * Display other play details, such as actors
 * Post box
@@ -29,7 +29,7 @@
 * Post endpoint (Charles)
 * Sentiment analysis (Anastasia)
 * Human review-approval workflow (Charles will look at admin site option, Ben will look at custom site option)
-* Get endpoint should return play lists, instead of all plays (Charles)
+* Make play list GET endpoint return specific play lists (Charles)
 * Display other play details, such as actors (Charles)
 * Play images (Charles)
 
