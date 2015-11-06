@@ -4,6 +4,8 @@ Welcome to the Statler wiki!
 
 **[Project Roles](https://github.com/GFUCABAM/statler/wiki/Project-Roles)**
 
+**[Tasks Left](https://github.com/GFUCABAM/statler/wiki/Meeting-Notes-2015-11-5)**
+
 **Software Specification:**<br>1. [Introduction](https://github.com/GFUCABAM/statler/wiki/Software-Specification-Introduction)<br>
 2. [Usage Scenario](https://github.com/GFUCABAM/statler/wiki/Usage-Scenario)<br>
 3. [Functional Model](https://github.com/GFUCABAM/statler/wiki/Functional-Model)<br>
@@ -17,6 +19,7 @@ Welcome to the Statler wiki!
 2. [Things to Install](https://github.com/GFUCABAM/statler/wiki/Things-to-Install)<br>
 3. [Django Tutorial](https://docs.djangoproject.com/en/1.8/intro/tutorial01/)<br>
 4. [JavaScript and jQuery Tutorials](https://github.com/GFUCABAM/statler/wiki/Tutorials-for-JavaScript-and-jQuery)<br>
-5. [URL Routing Diagram](https://github.com/GFUCABAM/statler/wiki/URL-Routing-Diagram)<br>
-6. [API Testing](https://github.com/GFUCABAM/statler/wiki/API-Testing)<br>
-7. [Automated API Testing](https://github.com/GFUCABAM/statler/wiki/Automated-API-Testing)
+5. [URL Routing Diagram](https://github.com/GFUCABAM/statler/wiki/URL-Routing-Diagram)
+
+**Testing:**<br>1. [API Testing](https://github.com/GFUCABAM/statler/wiki/API-Testing)<br>
+2. [Automated API Testing](https://github.com/GFUCABAM/statler/wiki/Automated-API-Testing)
