@@ -20,7 +20,7 @@
 * Display play ranking with JavaScript
 * Nag the DevOps team
 * Make site mobile-friendly
-* Give site proper meta information
+* Give site proper header tags
 
 # How we're getting there
 
@@ -43,5 +43,5 @@
 * Display play ranking with JavaScript
 * Landing page (Moses & Anthony)
 * Make site mobile-friendly (Moses)
-* Give site proper meta information (Moses)
+* Give site proper header tags (Moses)
 * Text quality analysis?
