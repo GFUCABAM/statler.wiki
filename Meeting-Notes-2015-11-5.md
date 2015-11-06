@@ -11,7 +11,7 @@
 * Post box
 * Landing page
 * POST endpoint
-* Sentiment analysis
+* Link to Sentiment API
 * Text quality analysis?
 * Human review-approval workflow
 * Play images
@@ -27,7 +27,7 @@
 ## Thursday 11/12
 * Post box (Anthony)
 * POST endpoint (Charles)
-* Sentiment analysis (Anastasia)
+* Link to Sentiment API (Anastasia)
 * Human review-approval workflow (Charles will look at admin site option, Ben will look at custom site option)
 * Make play list GET endpoint return specific play lists (Charles)
 * Display other play details, such as actors (Charles)
