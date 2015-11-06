@@ -8,9 +8,9 @@
 * Get endpoint should return play lists (instead of all plays)
 * Improve serialization in get endpoints
 * Display other play details (such as actors)
-* Post box
+* Post box (Anthony)
 * Landing page
-* Post endpoint
+* Post endpoint (Charles)
 * Sentiment analysis
 * Text quality analysis?
 * Human review approval workflow
