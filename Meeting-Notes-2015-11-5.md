@@ -41,3 +41,4 @@
 * Play ranking displayed by JavaScript
 * Landing page (Moses & Anthony)
 * Make site mobile-friendly (Moses)
+* Make site have proper meta information (Moses)
