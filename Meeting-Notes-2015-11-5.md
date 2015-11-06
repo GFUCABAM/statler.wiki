@@ -16,7 +16,7 @@
 * Human review approval workflow
 * Play images
 * Implement play ranking in database
-* Play ranking serialization
+* Implement Play ranking on server
 * Display play ranking with JavaScript
 * Nag the DevOps team
 * Make site mobile-friendly
@@ -37,7 +37,7 @@
 * Nag the DevOps team; have them ready for deployment by the 19th (Anastasia)
 * Improve serialization in get endpoints (Ben)
 * Implement play ranking in database (Ben)
-* Play ranking serialization (Ben)
+* Implement Play ranking on server (Ben)
 
 ## Tuesday 11/24
 * Display play ranking with JavaScript
