@@ -5,9 +5,9 @@
 * Details get endpoint
 
 # What we need by (11/26)
-* Get endpoint returns lists of plays that aren't all plays
+* Get endpoint should return play lists (instead of all plays)
 * Improve serialization in get endpoints
-* Display other play details such as actors
+* Display other play details (such as actors)
 * Post box
 * Landing page
 * Post endpoint
@@ -16,7 +16,9 @@
 * Human review approval workflow
 * Admin site better
 * Play images
-* Play ranking
+* Implement play ranking in database
+* Play ranking serialization
+* Play ranking displayed by JavaScript
 * Deployment
 
 # How we're getting there
