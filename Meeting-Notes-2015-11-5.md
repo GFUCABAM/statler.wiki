@@ -20,6 +20,7 @@
 * Play ranking displayed by JavaScript
 * Deployment
 * Make site mobile-friendly
+* Make site have proper meta information
 
 # How we're getting there
 
