@@ -22,4 +22,5 @@ Welcome to the Statler wiki!
 5. [URL Routing Diagram](https://github.com/GFUCABAM/statler/wiki/URL-Routing-Diagram)
 
 **Testing:**<br>1. [API Testing](https://github.com/GFUCABAM/statler/wiki/API-Testing)<br>
-2. [Automated API Testing](https://github.com/GFUCABAM/statler/wiki/Automated-API-Testing)
+2. [Automated API Testing](https://github.com/GFUCABAM/statler/wiki/Automated-API-Testing)<br>
+3. [Postman Details](https://github.com/GFUCABAM/statler/wiki/Postman-Details)
