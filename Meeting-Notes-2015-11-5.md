@@ -40,4 +40,4 @@
 ## Tuesday 11/24
 * Play ranking displayed by JavaScript
 * Landing page (Moses & Anthony)
-* Make site mobile-friendly (Moses & Anthony)
+* Make site mobile-friendly (Moses)
