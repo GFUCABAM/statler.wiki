@@ -23,4 +23,5 @@ Welcome to the Statler wiki!
 
 **Testing:**<br>1. [API Testing](https://github.com/GFUCABAM/statler/wiki/API-Testing)<br>
 2. [Automated API Testing](https://github.com/GFUCABAM/statler/wiki/Automated-API-Testing)<br>
-3. [Postman Details](https://github.com/GFUCABAM/statler/wiki/Postman-Details)
+3. [Postman Details](https://github.com/GFUCABAM/statler/wiki/Postman-Details)<br>
+4. [WinAutomation](https://github.com/GFUCABAM/statler/wiki/winautomation)
