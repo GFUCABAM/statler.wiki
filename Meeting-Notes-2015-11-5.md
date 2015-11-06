@@ -13,7 +13,7 @@
 * Post endpoint
 * Sentiment analysis
 * Text quality analysis?
-* Human review approval workflow
+* Human review-approval workflow
 * Play images
 * Implement play ranking in database
 * Implement Play ranking on server
@@ -28,7 +28,7 @@
 * Post box (Anthony)
 * Post endpoint (Charles)
 * Sentiment analysis (Anastasia)
-* Human review approval workflow (Charles will look at admin site option, Ben will look at custom site option)
+* Human review-approval workflow (Charles will look at admin site option, Ben will look at custom site option)
 * Get endpoint should return play lists, instead of all plays (Charles)
 * Display other play details, such as actors (Charles)
 * Play images (Charles)
