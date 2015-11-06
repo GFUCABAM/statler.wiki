@@ -17,7 +17,7 @@
 * Play images
 * Implement play ranking in database
 * Play ranking serialization
-* Play ranking displayed by JavaScript
+* Display play ranking with JavaScript
 * Nag the DevOps team
 * Make site mobile-friendly
 * Make site have proper meta information
@@ -40,7 +40,7 @@
 * Play ranking serialization (Ben)
 
 ## Tuesday 11/24
-* Play ranking displayed by JavaScript
+* Display play ranking with JavaScript
 * Landing page (Moses & Anthony)
 * Make site mobile-friendly (Moses)
 * Make site have proper meta information (Moses)
