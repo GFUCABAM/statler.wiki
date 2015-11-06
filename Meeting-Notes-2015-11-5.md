@@ -19,6 +19,7 @@
 * Play ranking serialization
 * Play ranking displayed by JavaScript
 * Deployment
+* Make site mobile-friendly
 
 # How we're getting there
 
@@ -32,9 +33,11 @@
 
 ## Thursday 11/19
 * Nag the DevOps team; have them ready for deployment by 19th (Anastasia)
-* Implement play ranking in database
-* Play ranking serialization
+* Implement play ranking in database (Ben)
+* Play ranking serialization (Ben)
 * Improve serialization in get endpoints (Ben)
 
 ## Tuesday 11/24
 * Play ranking displayed by JavaScript
+* Landing page (Moses & Anthony)
+* Make site mobile-friendly (Moses & Anthony)
