@@ -5,16 +5,15 @@
 * Details get endpoint
 
 # What we need by (11/26)
-* Get endpoint should return play lists (instead of all plays)
+* Get endpoint should return play lists, instead of all plays
 * Improve serialization in get endpoints
-* Display other play details (such as actors)
-* Post box (Anthony)
+* Display other play details, such as actors
+* Post box
 * Landing page
-* Post endpoint (Charles)
+* Post endpoint
 * Sentiment analysis
 * Text quality analysis?
 * Human review approval workflow
-* Admin site better
 * Play images
 * Implement play ranking in database
 * Play ranking serialization
@@ -22,3 +21,20 @@
 * Deployment
 
 # How we're getting there
+
+## Thursday 11/12
+* Post box (Anthony)
+* Post endpoint (Charles)
+* Sentiment analysis (Anastasia)
+* Human review approval workflow (Charles will look at admin site option, Ben will look at custom site option)
+* Get endpoint should return play lists, instead of all plays (Charles)
+* Display other play details, such as actors (Charles)
+
+## Thursday 11/19
+* Nag the DevOps team; have them ready for deployment by 19th (Anastasia)
+* Implement play ranking in database
+* Play ranking serialization
+* Improve serialization in get endpoints (Ben)
+
+## Tuesday 11/24
+* Play ranking displayed by JavaScript
