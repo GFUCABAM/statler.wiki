@@ -1,8 +1,8 @@
 # What we have (11/5)
 * List of plays page
 * Play details page
-* List get endpoint
-* Details get endpoint
+* List GET endpoint
+* Details GET endpoint
 
 # What we need by (11/26)
 * Make play list GET endpoint return specific play lists
