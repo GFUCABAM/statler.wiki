@@ -6,7 +6,7 @@
 
 # What we need by (11/26)
 * Get endpoint should return play lists, instead of all plays
-* Improve serialization in get endpoints
+* Improve serialization in GET endpoints
 * Display other play details, such as actors
 * Post box
 * Landing page
@@ -35,7 +35,7 @@
 
 ## Thursday 11/19
 * Nag the DevOps team; have them ready for deployment by the 19th (Anastasia)
-* Improve serialization in get endpoints (Ben)
+* Improve serialization in GET endpoints (Ben)
 * Implement play ranking in database (Ben)
 * Implement Play ranking on server (Ben)
 
