@@ -18,7 +18,7 @@
 * Implement play ranking in database
 * Play ranking serialization
 * Play ranking displayed by JavaScript
-* Nag the DevOps team; have them ready for deployment
+* Nag the DevOps team
 * Make site mobile-friendly
 * Make site have proper meta information
 
@@ -34,7 +34,7 @@
 * Play images (Charles)
 
 ## Thursday 11/19
-* Nag the DevOps team; have them ready for deployment (Anastasia)
+* Nag the DevOps team; have them ready for deployment by the 19th (Anastasia)
 * Improve serialization in get endpoints (Ben)
 * Implement play ranking in database (Ben)
 * Play ranking serialization (Ben)
