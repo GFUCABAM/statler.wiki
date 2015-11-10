@@ -57,22 +57,22 @@ When retrieved, the reviews will contain their timestamp (in [ISO 8601](https://
      4. Play List <p>
 A play list is a json collection of entries, each of which includes a play and an index.  Note that the list index will be nullable (equivalently, omittable). Though the method of generating play lists may differ at the server level, those differences are below the JSON level, and each list will be displayed to the client in the same format.
 <pre>GET /api/play-list/&lt;play_list_id&gt;
-[
-{
-    "index": 1,
-    "play": {
-         "id": "romeo-and-juliet",
-        "title": "Romeo & Juliet",
-        "director": "J. J. Abrams",
-        "actors": "Robert Downey Jr., Miss Piggy",
-        "showTimes": "April 1st (night 1)",
-        "description": "A Retro 60's sci-fi take on Shakespeare's classic."
-        "imageUrl": "/plays/romeo-and-juliet/image.jpg"
-        "rank": 3
-    }    
-},
-...
-]</pre>
+        [
+          {
+            "index": 1,
+            "play": {
+              "id": "romeo-and-juliet",
+              "title": "Romeo & Juliet",
+              "director": "J. J. Abrams",
+              "actors": "Robert Downey Jr., Miss Piggy",
+              "showTimes": "April 1st (night 1)",
+              "description": "A Retro 60's sci-fi take on Shakespeare's classic."
+              "imageUrl": "/plays/romeo-and-juliet/image.jpg"
+              "rank": 3
+            }
+          },
+          ...
+        ]</pre>
 
  4. Database Representation
      1. Database diagram: <p>
