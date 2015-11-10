@@ -40,19 +40,19 @@ Retrieving a play includes all related data, with the exception of its image. Th
          1. Inbound <p>
 When posted to the server, a review contains only the submitted text. The server will add the timestamp and rating before persisting it to the database.
 <pre>POST /api/play/&lt;play_id&gt;/reviews
-        {
-          "text": "This play was :-)"
-        }</pre>
+            {
+              "text": "This play was :-)"
+            }</pre>
          2. Outbound <p>
 When retrieved, the reviews will contain their timestamp (in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) compliant format) for the sake of ordering on the client side. The explicit rating, however, will never be shown to the user. (Recall that plays will only be ranked relatively, not rated independently.) Each play’s reviews will come back in a collection, and a POST (from above) will return a single record in the same format.
 <pre>GET /api/play/&lt;play_id&gt;/reviews
-        [
-          {
-            "text": "This play was :-)",
-            "date": "2015-09-27T22:54:00"
-          },
-          ...
-        ]</pre>
+            [
+              {
+                "text": "This play was :-)",
+                "date": "2015-09-27T22:54:00"
+              },
+              ...
+            ]</pre>
 
      4. Play List <p>
 A play list is a json collection of entries, each of which includes a play and an index.  Note that the list index will be nullable (equivalently, omittable). Though the method of generating play lists may differ at the server level, those differences are below the JSON level, and each list will be displayed to the client in the same format.
