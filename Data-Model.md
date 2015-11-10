@@ -61,7 +61,7 @@ A play list is a json collection of entries, each of which includes a play and a
 {
     "index": 1,
     "play": {
-        "id": "romeo-and-juliet",
+         "id": "romeo-and-juliet",
         "title": "Romeo & Juliet",
         "director": "J. J. Abrams",
         "actors": "Robert Downey Jr., Miss Piggy",
