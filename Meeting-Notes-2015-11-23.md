@@ -6,5 +6,5 @@
     `python manage.py createsuperuser`
 * Ben - URL rewrite
 * Anastasia - enter test data
-    *go to tententenreviews.com/admin/
+    * go to tententenreviews.com/admin/
 * Ben - arrange talking to theater class
