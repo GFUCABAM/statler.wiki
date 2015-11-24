@@ -13,7 +13,9 @@
 ###Finish Beta
 * Moses - Landing page style
 * Charles Landing page JavaScript
-* Charles & Ben - pull requests? Bootstrap? Header?
+* Ben - Nav bar
+* Ben - template inheritance
+* Charles & Ben - pull requests? Bootstrap?
 
 ###Insource GUI
 * Anastasia
