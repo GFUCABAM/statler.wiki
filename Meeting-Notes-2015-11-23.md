@@ -12,7 +12,7 @@
 
 ###Finish Beta
 * Moses - Landing page
-* Charles & Ben - pull requests
+* Charles & Ben - pull requests? Bootstrap? Header?
 
 ###Insource GUI
 * Anastasia
