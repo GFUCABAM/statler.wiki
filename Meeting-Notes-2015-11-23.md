@@ -12,7 +12,7 @@
 
 ###Finish Beta
 * Moses - Landing page style
-* Charles Landing page JavaScript
+* Charles - Landing page JavaScript
 * Ben - Nav bar
 * Ben - template inheritance
 * Charles - make pull requests
