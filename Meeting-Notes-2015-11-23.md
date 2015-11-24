@@ -2,7 +2,7 @@
 *Anthony - deployment
     <pre>git clone &lt;url&gt;
     cd ...
-    git checkout origin/master</pre
+    git checkout origin/master</pre>
     `python manage.py createsuperuser`
 *Ben - URL rewrite
 *Anastasia - enter test data
