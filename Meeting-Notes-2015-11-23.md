@@ -15,7 +15,7 @@
 * Charles - Landing page JavaScript
 * Ben - Nav bar
 * Ben - template inheritance
-* Charles - make pull requests
+* Charles - make pull request
 * Charles - Bootstrap?
 
 ###Insource GUI
