@@ -13,3 +13,6 @@
 ###Finish Beta
 * Moses - Landing page
 * Charles & Ben - pull requests
+
+###GUI
+* Anastasia
