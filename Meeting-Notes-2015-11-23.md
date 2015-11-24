@@ -14,5 +14,5 @@
 * Moses - Landing page
 * Charles & Ben - pull requests
 
-###GUI
+###Insource GUI
 * Anastasia
