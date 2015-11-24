@@ -11,7 +11,8 @@
 * Ben - arrange talking to theater class
 
 ###Finish Beta
-* Moses - Landing page
+* Moses - Landing page style
+* Charles Landing page JavaScript
 * Charles & Ben - pull requests? Bootstrap? Header?
 
 ###Insource GUI
