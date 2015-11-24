@@ -7,4 +7,9 @@
 * Ben - URL rewrite
 * Anastasia - enter test data
     * go to tententenreviews.com/admin/
+* Anastasia - write doc for theater people
 * Ben - arrange talking to theater class
+
+###Finish Beta
+* Moses - Landing page
+* Charles & Ben - pull requests
