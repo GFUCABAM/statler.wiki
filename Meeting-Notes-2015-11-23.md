@@ -16,7 +16,7 @@
 * Ben - Nav bar
 * Ben - template inheritance
 * Charles - make pull request
-* Charles - Bootstrap?
+* Ben - add Bootstrap
 
 ###Insource GUI
 * Anastasia
