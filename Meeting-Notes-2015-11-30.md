@@ -1,29 +1,29 @@
-  mime types?
-  long lines should wrap or be hidden (see screen capture)
-  load testing
-  done - are static files being served through django?
-  done - is play ranking working?
-  header image scaling on narrow screens
-  header title scaling on narrow screens
-  add loading gear gif
-turn off django debug mode
-  make it impossible to add or change reviews on admin site
-  add a way to see all reviews / new reviews in admin site
-  no - make things smaller on mobile?
-  change navbar style, remove beta
-outsource document generation?
-  no - put play descriptions back in play list page?
-put QR code on play programs?
-put url in program
-  add landing page pop-up review box
-recompile - remove unneeded CSS?
-  done - display reviews in order
-  say "no reviews to display"
-  navbar covers up header
-  images on description pages
-shrink images
-  cookie to remember when you've posted
-  add space at bottom of page
-  title font matches george fox
-  sans landing page play titles
-  no 'actors field', showtimes on new line with no 'showtimes:'
+  mime types?<br>
+  long lines should wrap or be hidden (see screen capture)<br>
+  load testing<br>
+  done - are static files being served through django?<br>
+  done - is play ranking working?<br>
+  header image scaling on narrow screens<br>
+  header title scaling on narrow screens<br>
+  add loading gear gif<br>
+turn off django debug mode<br>
+  make it impossible to add or change reviews on admin site<br>
+  add a way to see all reviews / new reviews in admin site<br>
+  no - make things smaller on mobile?<br>
+  change navbar style, remove beta<br>
+outsource document generation?<br>
+  no - put play descriptions back in play list page?<br>
+put QR code on play programs?<br>
+put url in program<br>
+  add landing page pop-up review box<br>
+recompile - remove unneeded CSS?<br>
+  done - display reviews in order<br>
+  say "no reviews to display"<br>
+  navbar covers up header<br>
+  images on description pages<br>
+shrink images<br>
+  cookie to remember when you've posted<br>
+  add space at bottom of page<br>
+  title font matches george fox<br>
+  sans landing page play titles<br>
+  no 'actors field', showtimes on new line with no 'showtimes:'<br>
