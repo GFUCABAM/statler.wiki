@@ -29,4 +29,4 @@ You can make aliases for git commands. See http://gitimmersion.com/lab_11.html.
 
 You can use <code>git log --graph --pretty=oneline</code> to see a graph of git commits.
 
-[Here](https://github.com/GFUCABAM/statler/network)'s the git branch graph. I also created my own version [here](https://github.com/GFUCABAM/statler/wiki/Git-Branch-Graph) because the auto-generated one is confusing.
+[Here](https://github.com/GFUCABAM/statler/network)'s the git branch graph.
