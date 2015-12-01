@@ -1,11 +1,5 @@
 Welcome to the Statler wiki!
 
-**[Project Schedule](https://github.com/GFUCABAM/statler/wiki/Master-Plan)**
-
-**[Project Roles](https://github.com/GFUCABAM/statler/wiki/Project-Roles)**
-
-**[Tasks Left](https://github.com/GFUCABAM/statler/wiki/Meeting-Notes-2015-11-5)**
-
 **Software Specification:**<br>1. [Introduction](https://github.com/GFUCABAM/statler/wiki/Software-Specification-Introduction)<br>
 2. [Usage Scenario](https://github.com/GFUCABAM/statler/wiki/Usage-Scenario)<br>
 3. [Functional Model](https://github.com/GFUCABAM/statler/wiki/Functional-Model)<br>
@@ -25,3 +19,7 @@ Welcome to the Statler wiki!
 2. [Automated API Testing](https://github.com/GFUCABAM/statler/wiki/Automated-API-Testing)<br>
 3. [Postman Details](https://github.com/GFUCABAM/statler/wiki/Postman-Details)<br>
 4. [WinAutomation](https://github.com/GFUCABAM/statler/wiki/winautomation)
+
+**[Project Schedule](https://github.com/GFUCABAM/statler/wiki/Master-Plan)**
+
+**[Project Roles](https://github.com/GFUCABAM/statler/wiki/Project-Roles)**
