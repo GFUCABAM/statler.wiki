@@ -5,4 +5,4 @@ If you have to create an account that needs to be shared for Ten Ten Ten Reviews
 
 1. Email address: tententenreviews@gmail.com
 
-2. password: Idontknow1?
+2. password:
