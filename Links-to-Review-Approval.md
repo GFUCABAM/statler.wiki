@@ -14,7 +14,7 @@ http://tententenreviews.com/util/approve/seeing-the-light/
 
 http://tententenreviews.com/util/approve/the-proposal/
 
-http://tententenreviews.com/util/approve/the-secret-of-mojo-man/
+http://tententenreviews.com/util/approve/the-secret-origin-of-mojo-man/
 
 http://tententenreviews.com/util/approve/sundried/
 
