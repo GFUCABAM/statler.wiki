@@ -1,5 +1,7 @@
 Welcome to the Statler wiki!
 
+**[Approve Reviews](https://github.com/GFUCABAM/statler/wiki/Links-to-Review-Approval)**
+
 **[Project Schedule](https://github.com/GFUCABAM/statler/wiki/Master-Plan)**
 
 **[Project Roles](https://github.com/GFUCABAM/statler/wiki/Project-Roles)**
