@@ -38,16 +38,16 @@ CHRONOLOGICAL PRESENTATION
 •	Setting up task between team members.
 •	Developed Excellence in Sales training course.
 
-5.	We have a Client 
+      5.	We have a Client 
 
 •	Lessons learned 
 •	Client interaction
 •	Issue with deployment
 •	Issues with assigning tasks
 •	Changes to project spec
-•	Added review of review and provided teacher with PDF of reviews.
+•	Added review of a review and provided a teacher with PDF of reviews.
 
-6.	Actual Work:
+      6.	Actual Work:
 
 •	Getting sever up and running
 •	Buying domain name
@@ -56,13 +56,13 @@ CHRONOLOGICAL PRESENTATION
 •	PostgreSQL server 
 •	Lessons learned about the actual work
 
-7.	Live deployment 
+      7.	Live deployment 
 
 •	Show site
 •	Lesson learned
 
-8.	Theater Response to our project
+      8.	Theater Response to our project
 
-9.	Conclusion of our site.
+      9.	Conclusion of our site.
 •    Lessons learned: one per person
 •    Our thoughts about the site and project.
