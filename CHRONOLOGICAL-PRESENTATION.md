@@ -4,19 +4,19 @@ Class Project
 
 CHRONOLOGICAL PRESENTATION
 
-0.	Introduction: Show them our wonderful site
+       0.	Introduction: Show them our wonderful site
 
 •	Who is our client
 •	What does our site do
 •	Why is our site cool
 
-1.	1St day	Getting Class project
+       1.	1St day	Getting Class project
 
 •       Project details 
 •	Understanding limitation
 •	Lessons learned about project and our ability
 
-2.	1St team meeting
+      2.	1St team meeting
 
 •	Changing project detail and finding limitations
 •	Project possibilities. 
@@ -24,14 +24,14 @@ CHRONOLOGICAL PRESENTATION
 •	Personal limitation
 •	Lessons learned
 
-3.	Creating team jobs 	Meeting up 
+      3.	Creating team jobs 	Meeting up 
 
 •       Creating team jobs
 •	Asking what can we do to help with the projection development?
 •	What is our limitation?
 •	Understanding our project?
 
-4.	Getting started	Now what: Assigning tasks
+      4.	Getting started	Now what: Assigning tasks
 
 
 •	Finding and getting a client to be part of our class project.
