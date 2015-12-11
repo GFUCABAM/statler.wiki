@@ -11,6 +11,16 @@ CHRONOLOGICAL PRESENTATION
 •	What does our site do
 
 •	Why is our site cool
+      
+•       http://tententenreviews.com/
+
+•     http://tententenreviews.com/play-list/all/
+      
+•     http://tententenreviews.com/play-list/wednesday/
+
+•    http://tententenreviews.com/play-list/thursday/
+
+•   http://tententenreviews.com/play-list/all/
 
        1.	1St day	Getting Class project
 
