@@ -52,7 +52,7 @@
 
 •	Understanding ourselves and the project?
 
-      4.	Getting started	Now what: Assigning tasks
+## Getting started	Now what: Assigning tasks
 
 
 •	Finding and getting a client to be part of our class project.
@@ -60,7 +60,7 @@
 •	Setting up task between team members.
 
 
-      5.	We have a Client 
+## We have a Client 
 
 •	Lessons learned 
 
@@ -74,7 +74,7 @@
 
 •	Added review of a review and provided a teacher with PDF of reviews.
 
-      6.	Actual Work:
+## Actual Work:
 
 •	Getting sever up and running
 
@@ -88,15 +88,15 @@
 
 •	Lessons learned about the actual work
 
-      7.	Live deployment 
+## Live deployment 
 
 •	Show site
 
 •	Lesson learned
 
-      8.	Theater Response to our project
+## Theater Response to our project
 
-      9.	Conclusion of our site.
+## Conclusion of our site.
 
 •    Lessons learned: one per person
 
