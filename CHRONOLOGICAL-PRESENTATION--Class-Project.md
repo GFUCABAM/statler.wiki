@@ -2,9 +2,7 @@
 
 ***
 
-
-
-       0.	Introduction: Show them our wonderful site
+## Introduction: Show them our wonderful site
 
 •	Who is our client
 
@@ -24,7 +22,7 @@
 
 •       http://tententenreviews.com/play-list/all/
 
-       1.	1St day	Getting Class project
+## 1St day	Getting Class project
 
 •       Project details 
 
@@ -32,7 +30,7 @@
 
 •	Lessons learned about project and our ability
 
-      2.	1St team meeting
+## 1St team meeting
 
 •	Changing project detail and finding limitations
 
@@ -44,7 +42,7 @@
 
 •	Lessons learned
 
-      3.	Creating team jobs 	Meeting up 
+## Creating team jobs 	Meeting up 
 
 •       Creating team jobs
 
