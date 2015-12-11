@@ -1,8 +1,8 @@
-2015 Fall - CSIS 321 A - Software 
+       #        2015 Fall - CSIS 321 A - Software 
 
-Class Project
+***
 
-CHRONOLOGICAL PRESENTATION
+
 
        0.	Introduction: Show them our wonderful site
 
