@@ -1,4 +1,4 @@
-* Landing Page (http://tententenreviews.com/, http://tttr-pre-prod.azurewebsites.net/)
+* Show Landing Page (http://tententenreviews.com/)
 * Original Problem Statement (http://nevonprojects.com/sentiment-based-movie-rating-system/)
 * Schedule (https://github.com/GFUCABAM/statler/wiki/Master-Plan)
     * Releases starting 10/15 (actually released 10/24)
@@ -18,6 +18,6 @@
     * Communication - insource, outsource, theatre
     * not being in the same room -> knowledge transfer -> owned code
 * FINAL PRODUCT
+    * Please only submit test reviews on our pre-prod deployment (http://tttr-pre-prod.azurewebsites.net/)
 * Theatre response
     * Got 201 reviews
-    * Please only submit test reviews on our pre-prod deployment (http://tttr-pre-prod.azurewebsites.net/)
