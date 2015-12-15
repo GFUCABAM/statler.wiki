@@ -2,11 +2,11 @@
 * **Anastasia** Original Problem Statement (http://nevonprojects.com/sentiment-based-movie-rating-system/)
 * **Anastasia** Client
 * **Anastasia** Our Spec (https://github.com/GFUCABAM/statler/wiki)
-* Schedule (https://github.com/GFUCABAM/statler/wiki/Master-Plan)
+* **Ben** Schedule (https://github.com/GFUCABAM/statler/wiki/Master-Plan)
     * Releases starting 10/15 (actually released 10/24)
     * Beta 11/19 (actually released 11/25)
     * Event 12/8 (on time)
-* Roles (https://github.com/GFUCABAM/statler/wiki/Project-Roles)
+* **Ben** Roles (https://github.com/GFUCABAM/statler/wiki/Project-Roles)
 * **Charles** HOW WE WORKED on GitHub
     * Issues (https://github.com/GFUCABAM/statler/issues?q=is%3Aissue+is%3Aclosed)
     * Milestones (https://github.com/GFUCABAM/statler/milestones?state=closed)
