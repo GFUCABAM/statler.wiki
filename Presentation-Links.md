@@ -19,5 +19,5 @@
     * not being in the same room -> knowledge transfer -> owned code
 * **Moses** FINAL PRODUCT
     * Please only submit test reviews on our pre-prod deployment (http://tttr-pre-prod.azurewebsites.net/)
-* Theatre response
+* **Anastasia** How it went / Theatre response
     * Got 201 reviews
