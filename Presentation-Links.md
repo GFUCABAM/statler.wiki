@@ -12,6 +12,7 @@
     * Milestones (https://github.com/GFUCABAM/statler/milestones?state=closed)
     * Branches - master, dev, for each person, some for features
     * Pull Requests for code review (https://github.com/GFUCABAM/statler/pulls?q=is%3Apr+is%3Aclosed)
+    * Used shared folder in Google Docs to develop spec and other docs
 * **Anthony -** CHALLENGES
     * Learning new Tech
     * Spec change by theatre (https://github.com/GFUCABAM/statler/issues/31)
