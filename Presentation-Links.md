@@ -1,4 +1,4 @@
-* **Ben -** Show Landing Page (http://tententenreviews.com/)
+* **Ben -** Say hi, show Landing Page (http://tententenreviews.com/)
 * **Anastasia -** Original Problem Statement (http://nevonprojects.com/sentiment-based-movie-rating-system/)
 * **Anastasia -** Client
 * **Anastasia -** Our Spec (https://github.com/GFUCABAM/statler/wiki)
