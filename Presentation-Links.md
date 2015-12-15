@@ -8,11 +8,13 @@
     * Event 12/8 (on time)
 * **Ben -** Roles (https://github.com/GFUCABAM/statler/wiki/Project-Roles)
 * **Charles -** HOW WE WORKED on GitHub
+    * Meeting every Monday & Thursday
     * Issues (https://github.com/GFUCABAM/statler/issues?q=is%3Aissue+is%3Aclosed)
     * Milestones (https://github.com/GFUCABAM/statler/milestones?state=closed)
     * Branches - master, dev, for each person, some for features
     * Pull Requests for code review (https://github.com/GFUCABAM/statler/pulls?q=is%3Apr+is%3Aclosed)
     * Used GitHub wiki and shared folder in Google Docs to develop spec and other docs
+    * We made a running shell early on and grew the software (this avoided integration issues)
 * **Anthony -** CHALLENGES
     * Learning new Tech
     * Spec change by theatre (https://github.com/GFUCABAM/statler/issues/31)
