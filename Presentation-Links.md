@@ -11,7 +11,7 @@
     * Issues (https://github.com/GFUCABAM/statler/issues?q=is%3Aissue+is%3Aclosed)
     * Milestones (https://github.com/GFUCABAM/statler/milestones?state=closed)
     * Pull Requests for code review (https://github.com/GFUCABAM/statler/pulls?q=is%3Apr+is%3Aclosed)
-* **Anthony -** ISSUES
+* **Anthony -** CHALLENGES
     * Learning new Tech
     * Spec change by theatre (https://github.com/GFUCABAM/statler/issues/31)
     * Deployment
