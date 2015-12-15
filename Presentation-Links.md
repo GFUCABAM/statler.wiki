@@ -1,12 +1,12 @@
-* Show Landing Page (http://tententenreviews.com/)
-* Original Problem Statement (http://nevonprojects.com/sentiment-based-movie-rating-system/)
+* Show Landing Page **Ben** (http://tententenreviews.com/)
+* Original Problem Statement **Anastasia** (http://nevonprojects.com/sentiment-based-movie-rating-system/)
+* Client **Anastasia**
+* Our Spec **Anastasia** (https://github.com/GFUCABAM/statler/wiki)
 * Schedule (https://github.com/GFUCABAM/statler/wiki/Master-Plan)
     * Releases starting 10/15 (actually released 10/24)
     * Beta 11/19 (actually released 11/25)
     * Event 12/8 (on time)
-* Our Spec (https://github.com/GFUCABAM/statler/wiki)
 * Roles (https://github.com/GFUCABAM/statler/wiki/Project-Roles)
-* Client
 * HOW WE WORKED on GitHub **Charles**
     * Issues (https://github.com/GFUCABAM/statler/issues?q=is%3Aissue+is%3Aclosed)
     * Milestones (https://github.com/GFUCABAM/statler/milestones?state=closed)
