@@ -22,7 +22,7 @@
 
 •       http://tententenreviews.com/play-list/all/
 
-## 1St day	Getting Class project
+## 1st day	Getting Class project
 
 •       Project details 
 
@@ -30,7 +30,7 @@
 
 •	Lessons learned about project and our ability
 
-## 1St team meeting
+## 1st team meeting
 
 •	Changing project detail and finding limitations
 
