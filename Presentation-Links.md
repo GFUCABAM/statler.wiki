@@ -7,7 +7,7 @@
 * Our Spec (https://github.com/GFUCABAM/statler/wiki)
 * Roles (https://github.com/GFUCABAM/statler/wiki/Project-Roles)
 * Client
-* HOW WE WORKED on GitHub __Anthony__
+* HOW WE WORKED on GitHub **Anthony**
     * Issues (https://github.com/GFUCABAM/statler/issues?q=is%3Aissue+is%3Aclosed)
     * Milestones (https://github.com/GFUCABAM/statler/milestones?state=closed)
     * Pull Requests for code review (https://github.com/GFUCABAM/statler/pulls?q=is%3Apr+is%3Aclosed)
