@@ -13,7 +13,7 @@
     * Pull Requests for code review (https://github.com/GFUCABAM/statler/pulls?q=is%3Apr+is%3Aclosed)
 * **Anthony -** ISSUES
     * Learning new Tech
-    * Spec change by theatre
+    * Spec change by theatre (https://github.com/GFUCABAM/statler/issues/31)
     * Deployment
     * Communication - insource, outsource, theatre
     * not being in the same room -> knowledge transfer -> owned code
